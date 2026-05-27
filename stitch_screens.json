@@ -1,0 +1,1159 @@
+{
+  "screens": [
+    {
+      "screenshot": {
+        "name": "projects/360571309152591789/files/11c8c476564141f4a8add3ae8d2a9f43",
+        "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0ugiVHlhUuie3xf1ekSld3zoGZ46sI3QGii-0AdiIiPRRpgVcPyZgLS31XqXVtvEyZElvVBVKdYGAGpFOIRiLvpaJluq4sKLAIv8xkKGPDRRIhzncKoZ3RK3mg8O1M-kU5jzPD-vVirYvi7JujAuAUr81DT6tEAmO_cDU4tOVhWCQ1NZ-QkU8opGuoWQXwOnkSE5ha-22cit4iq7icOAiQLWHe0kcIK3ABP1c8Zcbolmm97s2amKQLBm"
+      },
+      "htmlCode": {
+        "name": "projects/360571309152591789/files/f3f2584edd464892b861963d97470158",
+        "downloadUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ6Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpZCiVodG1sX2E3ZTVmMjhlYWQ1MjQ1N2U5MTVlNzc4MjZjZjM5NzBiEgsSBxDb3Jfj0RsYAZIBIgoKcHJvamVjdF9pZBIUQhIzNjA1NzEzMDkxNTI1OTE3ODk&filename=&opi=89354086",
+        "mimeType": "text/html"
+      },
+      "id": "1f46e072bc1545658d7a673e60dee25a",
+      "generatedBy": "HatterAgent",
+      "width": "780",
+      "height": "6872",
+      "title": "Dashboard con Animazioni",
+      "prompt": "Add a smooth entrance animation to the success score gauge. \n\n1. Create a CSS keyframe animation called 'gauge-fill' that animates the 'stroke-dashoffset' of the circular progress bar from its full length (empty) to the current value (82/100).\n2. Apply this animation to the cyan progress circle so it 'fills up' when the page loads.\n3. Add a counting animation to the '82' text so it increments from 0 to 82 over the same duration as the gauge animation (e.g., 1.5s or 2s).\n4. Use a script block at the end of the body to handle the number counting logic.\n5. Ensure the animation feels high-tech and smooth, matching the cyber-minimalist theme.\n6. Preserve all existing styles, content, and the design system tokens.",
+      "name": "projects/360571309152591789/screens/1f46e072bc1545658d7a673e60dee25a",
+      "theme": {
+        "colorMode": "DARK",
+        "font": "INTER",
+        "roundness": "ROUND_FOUR",
+        "customColor": "#00f0ff",
+        "headlineFont": "INTER",
+        "bodyFont": "INTER",
+        "labelFont": "INTER",
+        "namedColors": {
+          "primary": "#dbfcff",
+          "on_secondary": "#313030",
+          "outline_variant": "#3b494b",
+          "on_background": "#e5e2e1",
+          "outline": "#849495",
+          "on_primary_container": "#006970",
+          "secondary_container": "#474746",
+          "background": "#131313",
+          "surface_container": "#201f1f",
+          "error": "#ffb4ab",
+          "primary_fixed_dim": "#00dbe9",
+          "on_tertiary_container": "#715d00",
+          "secondary_fixed": "#e5e2e1",
+          "on_primary_fixed": "#002022",
+          "inverse_on_surface": "#313030",
+          "tertiary": "#fff5de",
+          "inverse_surface": "#e5e2e1",
+          "surface_tint": "#00dbe9",
+          "on_error_container": "#ffdad6",
+          "surface_container_highest": "#353534",
+          "tertiary_container": "#fed639",
+          "on_tertiary": "#3b2f00",
+          "error_container": "#93000a",
+          "tertiary_fixed": "#ffe179",
+          "secondary": "#c8c6c5",
+          "on_secondary_fixed_variant": "#474746",
+          "surface_container_high": "#2a2a2a",
+          "inverse_primary": "#006970",
+          "surface_container_lowest": "#0e0e0e",
+          "surface": "#131313",
+          "on_secondary_fixed": "#1c1b1b",
+          "surface_dim": "#131313",
+          "surface_variant": "#353534",
+          "on_tertiary_fixed_variant": "#554500",
+          "on_secondary_container": "#b7b5b4",
+          "tertiary_fixed_dim": "#eac324",
+          "on_tertiary_fixed": "#231b00",
+          "surface_bright": "#3a3939",
+          "on_surface_variant": "#b9cacb",
+          "surface_container_low": "#1c1b1b",
+          "primary_fixed": "#7df4ff",
+          "on_primary": "#00363a",
+          "on_error": "#690005",
+          "secondary_fixed_dim": "#c8c6c5",
+          "on_primary_fixed_variant": "#004f54",
+          "primary_container": "#00f0ff",
+          "on_surface": "#e5e2e1"
+        },
+        "designMd": "---\nname: Cyber-Minimalist Marketing Assistant\ncolors:\n  surface: '#131313'\n  surface-dim: '#131313'\n  surface-bright: '#3a3939'\n  surface-container-lowest: '#0e0e0e'\n  surface-container-low: '#1c1b1b'\n  surface-container: '#201f1f'\n  surface-container-high: '#2a2a2a'\n  surface-container-highest: '#353534'\n  on-surface: '#e5e2e1'\n  on-surface-variant: '#b9cacb'\n  inverse-surface: '#e5e2e1'\n  inverse-on-surface: '#313030'\n  outline: '#849495'\n  outline-variant: '#3b494b'\n  surface-tint: '#00dbe9'\n  primary: '#dbfcff'\n  on-primary: '#00363a'\n  primary-container: '#00f0ff'\n  on-primary-container: '#006970'\n  inverse-primary: '#006970'\n  secondary: '#c8c6c5'\n  on-secondary: '#313030'\n  secondary-container: '#474746'\n  on-secondary-container: '#b7b5b4'\n  tertiary: '#fff5de'\n  on-tertiary: '#3b2f00'\n  tertiary-container: '#fed639'\n  on-tertiary-container: '#715d00'\n  error: '#ffb4ab'\n  on-error: '#690005'\n  error-container: '#93000a'\n  on-error-container: '#ffdad6'\n  primary-fixed: '#7df4ff'\n  primary-fixed-dim: '#00dbe9'\n  on-primary-fixed: '#002022'\n  on-primary-fixed-variant: '#004f54'\n  secondary-fixed: '#e5e2e1'\n  secondary-fixed-dim: '#c8c6c5'\n  on-secondary-fixed: '#1c1b1b'\n  on-secondary-fixed-variant: '#474746'\n  tertiary-fixed: '#ffe179'\n  tertiary-fixed-dim: '#eac324'\n  on-tertiary-fixed: '#231b00'\n  on-tertiary-fixed-variant: '#554500'\n  background: '#131313'\n  on-background: '#e5e2e1'\n  surface-variant: '#353534'\ntypography:\n  display-lg:\n    fontFamily: Inter\n    fontSize: 48px\n    fontWeight: '700'\n    lineHeight: 56px\n    letterSpacing: -0.02em\n  headline-lg:\n    fontFamily: Inter\n    fontSize: 32px\n    fontWeight: '600'\n    lineHeight: 40px\n    letterSpacing: -0.01em\n  headline-lg-mobile:\n    fontFamily: Inter\n    fontSize: 28px\n    fontWeight: '600'\n    lineHeight: 36px\n    letterSpacing: -0.01em\n  body-md:\n    fontFamily: Inter\n    fontSize: 16px\n    fontWeight: '400'\n    lineHeight: 24px\n    letterSpacing: 0em\n  label-sm:\n    fontFamily: Inter\n    fontSize: 12px\n    fontWeight: '600'\n    lineHeight: 16px\n    letterSpacing: 0.05em\n  mono-metrics:\n    fontFamily: JetBrains Mono\n    fontSize: 20px\n    fontWeight: '500'\n    lineHeight: 28px\nrounded:\n  sm: 0.125rem\n  DEFAULT: 0.25rem\n  md: 0.375rem\n  lg: 0.5rem\n  xl: 0.75rem\n  full: 9999px\nspacing:\n  unit: 8px\n  container-max-width: 1200px\n  gutter: 24px\n  margin-mobile: 16px\n  margin-desktop: 40px\n---\n\n## Brand & Style\n\nL'identità di questo design system è radicata in un'estetica **High-Tech Minimalista**, progettata per evocare precisione, velocità e intelligenza artificiale avanzata. Il sistema si rivolge a professionisti del marketing che cercano uno strumento potente ma privo di distrazioni visive.\n\nLo stile combina il **Minimalismo** estremo con accenti **Glassmorphic** e influenze **Cyberpunk raffinate**. L'interfaccia deve apparire come un cruscotto di comando di una tecnologia d'avanguardia: superfici scure profonde, contrasti elevati e un uso chirurgico della luce. L'obiettivo è generare una risposta emotiva di fiducia tecnologica e controllo assoluto sui dati.\n\n## Colors\n\nIl sistema colore è rigorosamente scuro per massimizzare il contrasto e ridurre l'affaticamento visivo. \n\n- **Primary (Electric Blue):** Utilizzato esclusivamente per inviti all'azione (CTA), stati attivi e indicatori di progresso critici. Deve \"vibrare\" contro lo sfondo scuro.\n- **Background (Deep Black):** `#0A0A0A` è la base per tutte le superfici principali, creando un senso di profondità infinita.\n- **Surface (Dark Gray):** `#1A1A1A` e `#2E2E2E` definiscono i livelli dei contenitori e delle card, separandoli dal fondo.\n- **High Contrast:** Il testo primario è bianco puro per una leggibilità impeccabile, mentre il testo secondario utilizza grigi freddi per stabilire una chiara gerarchia visiva.\n\n## Typography\n\nIl sistema utilizza **Inter** come carattere primario per la sua natura sistematica e pulita, garantendo leggibilità su schermi ad alta densità. Per le metriche e i dati tecnici (come nel tachimetro), viene introdotto un carattere monospaziato opzionale per enfatizzare l'aspetto \"data-driven\".\n\nLe gerarchie sono costruite su una scala rigida. I titoli grandi utilizzano un tracking (letter spacing) negativo per un look più editoriale e compatto, mentre le label tecniche utilizzano il maiuscolo con spaziatura espansa per facilitare la scansione rapida delle categorie.\n\n## Layout & Spacing\n\nIl layout segue un modello a **griglia fluida da 12 colonne** su desktop, che si riduce a 4 colonne su mobile. La filosofia spaziale si basa su una scala a 8 pixel, garantendo che ogni elemento sia matematicamente allineato.\n\n- **Margini ampi:** Per preservare il look premium, viene utilizzato molto spazio vuoto (negativo) attorno ai moduli principali.\n- **Contenitori:** Le card e i moduli informativi utilizzano padding interni generosi (24px o 32px) per evitare il sovraffollamento visivo.\n- **Rhythm:** Gli elementi correlati sono raggruppati con spaziature strette (8px, 16px), mentre le sezioni principali sono separate da intervalli ampi (64px, 80px).\n\n## Elevation & Depth\n\nIn questo design system, la profondità non è resa tramite ombre realistiche, ma attraverso **livelli tonali e bagliori atmosferici**:\n\n1.  **Livelli di superficie:** Più un elemento è gerarchicamente importante (o interattivo), più il suo colore di sfondo diventa chiaro (es. da `#0A0A0A` a `#1A1A1A`).\n2.  **Bordi \"Ghost\":** I contenitori utilizzano bordi sottili (1px) con opacità ridotta (bianco al 10%) per definire i limiti senza appesantire la UI.\n3.  **Neon Glow:** Gli elementi attivi o i pulsanti primari emettono un bagliore esterno soffuso (`box-shadow`) del colore primario, simulando una sorgente luminosa su un pannello tecnico.\n4.  **Backdrop Blur:** Per i menu a comparsa o i modali, viene applicato un effetto vetro satinato con sfocatura dello sfondo per mantenere il contesto sottostante.\n\n## Shapes\n\nIl linguaggio delle forme è **razionale e controllato**. Viene adottata una rotondità \"Soft\" (4px - 8px) per ammorbidire l'aspetto tecnico senza renderlo ludico. \n\nI pulsanti e le card utilizzano angoli definiti per comunicare stabilità e precisione architettonica. Le forme circolari sono riservate esclusivamente agli elementi di visualizzazione dati, come il tachimetro e gli indicatori di stato, creando un contrasto geometrico con la struttura ortogonale della griglia.\n\n## Components\n\n- **Glowing Buttons:** I pulsanti primari hanno uno sfondo pieno Electric Blue e un'ombra esterna sfumata dello stesso colore. I pulsanti secondari sono \"ghost\" con bordo sottile.\n- **Sleek Text Areas:** I campi di input sono minimali, con solo una linea inferiore o un bordo sottilissimo. Al focus, la linea brilla di blu elettrico.\n- **Futuristic Cards:** I moduli presentano un leggero gradiente lineare scuro e un bordo superiore più luminoso per simulare il riflesso della luce su un vetro.\n- **Data Visualization (Speedometer):** Il tachimetro deve essere renderizzato con tratti sottili (stroke-width: 2px) e gradienti angolari. La lancetta o l'indicatore di progresso emette un bagliore nel punto di valore corrente.\n- **Chips & Tags:** Piccoli elementi rettangolari con bordi definiti, utilizzati per categorizzare i dati di marketing, con icone monocromatiche minimali.\n- **Status Indicators:** Micro-punti pulsanti per indicare processi IA in tempo reale o connessioni attive.",
+        "colorVariant": "FIDELITY",
+        "overridePrimaryColor": "#00f0ff",
+        "overrideSecondaryColor": "#1a1a1a",
+        "overrideNeutralColor": "#0a0a0a",
+        "spacingScale": 2,
+        "typography": {
+          "display-lg": {
+            "fontFamily": "Inter",
+            "fontSize": "48px",
+            "fontWeight": "700",
+            "lineHeight": "56px",
+            "letterSpacing": "-0.02em"
+          },
+          "body-md": {
+            "fontFamily": "Inter",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "24px",
+            "letterSpacing": "0em"
+          },
+          "label-sm": {
+            "fontFamily": "Inter",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "16px",
+            "letterSpacing": "0.05em"
+          },
+          "mono-metrics": {
+            "fontFamily": "JetBrains Mono",
+            "fontSize": "20px",
+            "fontWeight": "500",
+            "lineHeight": "28px"
+          },
+          "headline-lg-mobile": {
+            "fontFamily": "Inter",
+            "fontSize": "28px",
+            "fontWeight": "600",
+            "lineHeight": "36px",
+            "letterSpacing": "-0.01em"
+          },
+          "headline-lg": {
+            "fontFamily": "Inter",
+            "fontSize": "32px",
+            "fontWeight": "600",
+            "lineHeight": "40px",
+            "letterSpacing": "-0.01em"
+          }
+        },
+        "spacing": {
+          "container-max-width": "1200px",
+          "gutter": "24px",
+          "margin-mobile": "16px",
+          "margin-desktop": "40px",
+          "unit": "8px"
+        },
+        "headlineFontFamily": "Inter",
+        "bodyFontFamily": "Inter",
+        "labelFontFamily": "Inter"
+      },
+      "deviceType": "MOBILE",
+      "screenType": "DESIGN",
+      "screenMetadata": {
+        "agentType": "PRO_AGENT",
+        "status": "COMPLETE"
+      },
+      "designSystem": {
+        "name": "assets/a08599ef1e064f62bcd40ab37e5e25ee",
+        "designSystem": {
+          "displayName": "Cyber-Minimalist Marketing Assistant",
+          "styleGuidelines": "## Brand & Style\n\nL'identità di questo design system è radicata in un'estetica **High-Tech Minimalista**, progettata per evocare precisione, velocità e intelligenza artificiale avanzata. Il sistema si rivolge a professionisti del marketing che cercano uno strumento potente ma privo di distrazioni visive.\n\nLo stile combina il **Minimalismo** estremo con accenti **Glassmorphic** e influenze **Cyberpunk raffinate**. L'interfaccia deve apparire come un cruscotto di comando di una tecnologia d'avanguardia: superfici scure profonde, contrasti elevati e un uso chirurgico della luce. L'obiettivo è generare una risposta emotiva di fiducia tecnologica e controllo assoluto sui dati.\n\n## Layout & Spacing\n\nIl layout segue un modello a **griglia fluida da 12 colonne** su desktop, che si riduce a 4 colonne su mobile. La filosofia spaziale si basa su una scala a 8 pixel, garantendo che ogni elemento sia matematicamente allineato.\n\n- **Margini ampi:** Per preservare il look premium, viene utilizzato molto spazio vuoto (negativo) attorno ai moduli principali.\n- **Contenitori:** Le card e i moduli informativi utilizzano padding interni generosi (24px o 32px) per evitare il sovraffollamento visivo.\n- **Rhythm:** Gli elementi correlati sono raggruppati con spaziature strette (8px, 16px), mentre le sezioni principali sono separate da intervalli ampi (64px, 80px).\n\n## Elevation & Depth\n\nIn questo design system, la profondità non è resa tramite ombre realistiche, ma attraverso **livelli tonali e bagliori atmosferici**:\n\n1.  **Livelli di superficie:** Più un elemento è gerarchicamente importante (o interattivo), più il suo colore di sfondo diventa chiaro (es. da `#0A0A0A` a `#1A1A1A`).\n2.  **Bordi \"Ghost\":** I contenitori utilizzano bordi sottili (1px) con opacità ridotta (bianco al 10%) per definire i limiti senza appesantire la UI.\n3.  **Neon Glow:** Gli elementi attivi o i pulsanti primari emettono un bagliore esterno soffuso (`box-shadow`) del colore primario, simulando una sorgente luminosa su un pannello tecnico.\n4.  **Backdrop Blur:** Per i menu a comparsa o i modali, viene applicato un effetto vetro satinato con sfocatura dello sfondo per mantenere il contesto sottostante.\n\n## Components\n\n- **Glowing Buttons:** I pulsanti primari hanno uno sfondo pieno Electric Blue e un'ombra esterna sfumata dello stesso colore. I pulsanti secondari sono \"ghost\" con bordo sottile.\n- **Sleek Text Areas:** I campi di input sono minimali, con solo una linea inferiore o un bordo sottilissimo. Al focus, la linea brilla di blu elettrico.\n- **Futuristic Cards:** I moduli presentano un leggero gradiente lineare scuro e un bordo superiore più luminoso per simulare il riflesso della luce su un vetro.\n- **Data Visualization (Speedometer):** Il tachimetro deve essere renderizzato con tratti sottili (stroke-width: 2px) e gradienti angolari. La lancetta o l'indicatore di progresso emette un bagliore nel punto di valore corrente.\n- **Chips & Tags:** Piccoli elementi rettangolari con bordi definiti, utilizzati per categorizzare i dati di marketing, con icone monocromatiche minimali.\n- **Status Indicators:** Micro-punti pulsanti per indicare processi IA in tempo reale o connessioni attive.",
+          "theme": {
+            "colorMode": "DARK",
+            "font": "INTER",
+            "roundness": "ROUND_FOUR",
+            "customColor": "#00f0ff",
+            "headlineFont": "INTER",
+            "bodyFont": "INTER",
+            "labelFont": "INTER",
+            "namedColors": {
+              "on_tertiary_fixed_variant": "#554500",
+              "surface_variant": "#353534",
+              "surface_dim": "#131313",
+              "on_secondary_fixed_variant": "#474746",
+              "secondary": "#c8c6c5",
+              "tertiary_fixed": "#ffe179",
+              "error_container": "#93000a",
+              "on_secondary_fixed": "#1c1b1b",
+              "surface_container_lowest": "#0e0e0e",
+              "surface": "#131313",
+              "surface_container_high": "#2a2a2a",
+              "inverse_primary": "#006970",
+              "secondary_fixed_dim": "#c8c6c5",
+              "on_error": "#690005",
+              "primary_fixed": "#7df4ff",
+              "on_primary": "#00363a",
+              "surface_container_low": "#1c1b1b",
+              "on_surface_variant": "#b9cacb",
+              "on_surface": "#e5e2e1",
+              "primary_container": "#00f0ff",
+              "on_primary_fixed_variant": "#004f54",
+              "tertiary_fixed_dim": "#eac324",
+              "on_secondary_container": "#b7b5b4",
+              "surface_bright": "#3a3939",
+              "on_tertiary_fixed": "#231b00",
+              "error": "#ffb4ab",
+              "primary_fixed_dim": "#00dbe9",
+              "surface_container": "#201f1f",
+              "background": "#131313",
+              "on_tertiary_container": "#715d00",
+              "secondary_fixed": "#e5e2e1",
+              "on_secondary": "#313030",
+              "primary": "#dbfcff",
+              "on_primary_container": "#006970",
+              "secondary_container": "#474746",
+              "on_background": "#e5e2e1",
+              "outline": "#849495",
+              "outline_variant": "#3b494b",
+              "on_error_container": "#ffdad6",
+              "surface_container_highest": "#353534",
+              "inverse_surface": "#e5e2e1",
+              "surface_tint": "#00dbe9",
+              "on_tertiary": "#3b2f00",
+              "tertiary_container": "#fed639",
+              "on_primary_fixed": "#002022",
+              "inverse_on_surface": "#313030",
+              "tertiary": "#fff5de"
+            },
+            "designMd": "---\nname: Cyber-Minimalist Marketing Assistant\ncolors:\n  surface: '#131313'\n  surface-dim: '#131313'\n  surface-bright: '#3a3939'\n  surface-container-lowest: '#0e0e0e'\n  surface-container-low: '#1c1b1b'\n  surface-container: '#201f1f'\n  surface-container-high: '#2a2a2a'\n  surface-container-highest: '#353534'\n  on-surface: '#e5e2e1'\n  on-surface-variant: '#b9cacb'\n  inverse-surface: '#e5e2e1'\n  inverse-on-surface: '#313030'\n  outline: '#849495'\n  outline-variant: '#3b494b'\n  surface-tint: '#00dbe9'\n  primary: '#dbfcff'\n  on-primary: '#00363a'\n  primary-container: '#00f0ff'\n  on-primary-container: '#006970'\n  inverse-primary: '#006970'\n  secondary: '#c8c6c5'\n  on-secondary: '#313030'\n  secondary-container: '#474746'\n  on-secondary-container: '#b7b5b4'\n  tertiary: '#fff5de'\n  on-tertiary: '#3b2f00'\n  tertiary-container: '#fed639'\n  on-tertiary-container: '#715d00'\n  error: '#ffb4ab'\n  on-error: '#690005'\n  error-container: '#93000a'\n  on-error-container: '#ffdad6'\n  primary-fixed: '#7df4ff'\n  primary-fixed-dim: '#00dbe9'\n  on-primary-fixed: '#002022'\n  on-primary-fixed-variant: '#004f54'\n  secondary-fixed: '#e5e2e1'\n  secondary-fixed-dim: '#c8c6c5'\n  on-secondary-fixed: '#1c1b1b'\n  on-secondary-fixed-variant: '#474746'\n  tertiary-fixed: '#ffe179'\n  tertiary-fixed-dim: '#eac324'\n  on-tertiary-fixed: '#231b00'\n  on-tertiary-fixed-variant: '#554500'\n  background: '#131313'\n  on-background: '#e5e2e1'\n  surface-variant: '#353534'\ntypography:\n  display-lg:\n    fontFamily: Inter\n    fontSize: 48px\n    fontWeight: '700'\n    lineHeight: 56px\n    letterSpacing: -0.02em\n  headline-lg:\n    fontFamily: Inter\n    fontSize: 32px\n    fontWeight: '600'\n    lineHeight: 40px\n    letterSpacing: -0.01em\n  headline-lg-mobile:\n    fontFamily: Inter\n    fontSize: 28px\n    fontWeight: '600'\n    lineHeight: 36px\n    letterSpacing: -0.01em\n  body-md:\n    fontFamily: Inter\n    fontSize: 16px\n    fontWeight: '400'\n    lineHeight: 24px\n    letterSpacing: 0em\n  label-sm:\n    fontFamily: Inter\n    fontSize: 12px\n    fontWeight: '600'\n    lineHeight: 16px\n    letterSpacing: 0.05em\n  mono-metrics:\n    fontFamily: JetBrains Mono\n    fontSize: 20px\n    fontWeight: '500'\n    lineHeight: 28px\nrounded:\n  sm: 0.125rem\n  DEFAULT: 0.25rem\n  md: 0.375rem\n  lg: 0.5rem\n  xl: 0.75rem\n  full: 9999px\nspacing:\n  unit: 8px\n  container-max-width: 1200px\n  gutter: 24px\n  margin-mobile: 16px\n  margin-desktop: 40px\n---\n\n## Brand & Style\n\nL'identità di questo design system è radicata in un'estetica **High-Tech Minimalista**, progettata per evocare precisione, velocità e intelligenza artificiale avanzata. Il sistema si rivolge a professionisti del marketing che cercano uno strumento potente ma privo di distrazioni visive.\n\nLo stile combina il **Minimalismo** estremo con accenti **Glassmorphic** e influenze **Cyberpunk raffinate**. L'interfaccia deve apparire come un cruscotto di comando di una tecnologia d'avanguardia: superfici scure profonde, contrasti elevati e un uso chirurgico della luce. L'obiettivo è generare una risposta emotiva di fiducia tecnologica e controllo assoluto sui dati.\n\n## Colors\n\nIl sistema colore è rigorosamente scuro per massimizzare il contrasto e ridurre l'affaticamento visivo. \n\n- **Primary (Electric Blue):** Utilizzato esclusivamente per inviti all'azione (CTA), stati attivi e indicatori di progresso critici. Deve \"vibrare\" contro lo sfondo scuro.\n- **Background (Deep Black):** `#0A0A0A` è la base per tutte le superfici principali, creando un senso di profondità infinita.\n- **Surface (Dark Gray):** `#1A1A1A` e `#2E2E2E` definiscono i livelli dei contenitori e delle card, separandoli dal fondo.\n- **High Contrast:** Il testo primario è bianco puro per una leggibilità impeccabile, mentre il testo secondario utilizza grigi freddi per stabilire una chiara gerarchia visiva.\n\n## Typography\n\nIl sistema utilizza **Inter** come carattere primario per la sua natura sistematica e pulita, garantendo leggibilità su schermi ad alta densità. Per le metriche e i dati tecnici (come nel tachimetro), viene introdotto un carattere monospaziato opzionale per enfatizzare l'aspetto \"data-driven\".\n\nLe gerarchie sono costruite su una scala rigida. I titoli grandi utilizzano un tracking (letter spacing) negativo per un look più editoriale e compatto, mentre le label tecniche utilizzano il maiuscolo con spaziatura espansa per facilitare la scansione rapida delle categorie.\n\n## Layout & Spacing\n\nIl layout segue un modello a **griglia fluida da 12 colonne** su desktop, che si riduce a 4 colonne su mobile. La filosofia spaziale si basa su una scala a 8 pixel, garantendo che ogni elemento sia matematicamente allineato.\n\n- **Margini ampi:** Per preservare il look premium, viene utilizzato molto spazio vuoto (negativo) attorno ai moduli principali.\n- **Contenitori:** Le card e i moduli informativi utilizzano padding interni generosi (24px o 32px) per evitare il sovraffollamento visivo.\n- **Rhythm:** Gli elementi correlati sono raggruppati con spaziature strette (8px, 16px), mentre le sezioni principali sono separate da intervalli ampi (64px, 80px).\n\n## Elevation & Depth\n\nIn questo design system, la profondità non è resa tramite ombre realistiche, ma attraverso **livelli tonali e bagliori atmosferici**:\n\n1.  **Livelli di superficie:** Più un elemento è gerarchicamente importante (o interattivo), più il suo colore di sfondo diventa chiaro (es. da `#0A0A0A` a `#1A1A1A`).\n2.  **Bordi \"Ghost\":** I contenitori utilizzano bordi sottili (1px) con opacità ridotta (bianco al 10%) per definire i limiti senza appesantire la UI.\n3.  **Neon Glow:** Gli elementi attivi o i pulsanti primari emettono un bagliore esterno soffuso (`box-shadow`) del colore primario, simulando una sorgente luminosa su un pannello tecnico.\n4.  **Backdrop Blur:** Per i menu a comparsa o i modali, viene applicato un effetto vetro satinato con sfocatura dello sfondo per mantenere il contesto sottostante.\n\n## Shapes\n\nIl linguaggio delle forme è **razionale e controllato**. Viene adottata una rotondità \"Soft\" (4px - 8px) per ammorbidire l'aspetto tecnico senza renderlo ludico. \n\nI pulsanti e le card utilizzano angoli definiti per comunicare stabilità e precisione architettonica. Le forme circolari sono riservate esclusivamente agli elementi di visualizzazione dati, come il tachimetro e gli indicatori di stato, creando un contrasto geometrico con la struttura ortogonale della griglia.\n\n## Components\n\n- **Glowing Buttons:** I pulsanti primari hanno uno sfondo pieno Electric Blue e un'ombra esterna sfumata dello stesso colore. I pulsanti secondari sono \"ghost\" con bordo sottile.\n- **Sleek Text Areas:** I campi di input sono minimali, con solo una linea inferiore o un bordo sottilissimo. Al focus, la linea brilla di blu elettrico.\n- **Futuristic Cards:** I moduli presentano un leggero gradiente lineare scuro e un bordo superiore più luminoso per simulare il riflesso della luce su un vetro.\n- **Data Visualization (Speedometer):** Il tachimetro deve essere renderizzato con tratti sottili (stroke-width: 2px) e gradienti angolari. La lancetta o l'indicatore di progresso emette un bagliore nel punto di valore corrente.\n- **Chips & Tags:** Piccoli elementi rettangolari con bordi definiti, utilizzati per categorizzare i dati di marketing, con icone monocromatiche minimali.\n- **Status Indicators:** Micro-punti pulsanti per indicare processi IA in tempo reale o connessioni attive.",
+            "colorVariant": "FIDELITY",
+            "overridePrimaryColor": "#00f0ff",
+            "overrideSecondaryColor": "#1a1a1a",
+            "overrideNeutralColor": "#0a0a0a",
+            "spacingScale": 2,
+            "typography": {
+              "body-md": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "letterSpacing": "0em"
+              },
+              "headline-lg": {
+                "fontFamily": "Inter",
+                "fontSize": "32px",
+                "fontWeight": "600",
+                "lineHeight": "40px",
+                "letterSpacing": "-0.01em"
+              },
+              "mono-metrics": {
+                "fontFamily": "JetBrains Mono",
+                "fontSize": "20px",
+                "fontWeight": "500",
+                "lineHeight": "28px"
+              },
+              "label-sm": {
+                "fontFamily": "Inter",
+                "fontSize": "12px",
+                "fontWeight": "600",
+                "lineHeight": "16px",
+                "letterSpacing": "0.05em"
+              },
+              "headline-lg-mobile": {
+                "fontFamily": "Inter",
+                "fontSize": "28px",
+                "fontWeight": "600",
+                "lineHeight": "36px",
+                "letterSpacing": "-0.01em"
+              },
+              "display-lg": {
+                "fontFamily": "Inter",
+                "fontSize": "48px",
+                "fontWeight": "700",
+                "lineHeight": "56px",
+                "letterSpacing": "-0.02em"
+              }
+            },
+            "spacing": {
+              "container-max-width": "1200px",
+              "unit": "8px",
+              "margin-mobile": "16px",
+              "gutter": "24px",
+              "margin-desktop": "40px"
+            },
+            "headlineFontFamily": "Inter",
+            "bodyFontFamily": "Inter",
+            "labelFontFamily": "Inter"
+          }
+        },
+        "version": "1"
+      }
+    },
+    {
+      "htmlCode": {
+        "name": "projects/360571309152591789/files/ec825b41c9fa40c097f4db595e6a510a",
+        "downloadUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ6Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpZCiVodG1sXzdmODcwMzc3OGNmODQ1MTZiYmYzZjVjNDBhMDJkMzU1EgsSBxDb3Jfj0RsYAZIBIgoKcHJvamVjdF9pZBIUQhIzNjA1NzEzMDkxNTI1OTE3ODk&filename=&opi=89354086",
+        "mimeType": "text/html"
+      },
+      "id": "963d691340ec4d8bb159e9a1f92b6890",
+      "generatedBy": "prototype_v2_agent",
+      "width": "390",
+      "height": "884",
+      "title": "Business Idea Validator",
+      "name": "projects/360571309152591789/screens/963d691340ec4d8bb159e9a1f92b6890",
+      "theme": {},
+      "deviceType": "MOBILE",
+      "screenType": "PROTOTYPE_V2",
+      "screenMetadata": {
+        "agentType": "PRO_AGENT",
+        "status": "COMPLETE",
+        "prototypeSpec": {
+          "initScreenId": "ac02e6fe55c94443b3636657419ad484",
+          "screenIds": [
+            "3da98e1865984920a51677a762e747d8",
+            "ac02e6fe55c94443b3636657419ad484",
+            "1f46e072bc1545658d7a673e60dee25a"
+          ],
+          "links": {
+            "ac02e6fe55c94443b3636657419ad484": {
+              "links": [
+                {
+                  "xpath": "//button[@id='validate-btn']",
+                  "targetScreenId": "1f46e072bc1545658d7a673e60dee25a",
+                  "transition": "PUSH",
+                  "state": "default"
+                },
+                {
+                  "xpath": "//nav//a[contains(., 'Dashboard')]",
+                  "targetScreenId": "3da98e1865984920a51677a762e747d8",
+                  "transition": "NONE",
+                  "state": "default"
+                }
+              ]
+            },
+            "3da98e1865984920a51677a762e747d8": {
+              "links": [
+                {
+                  "xpath": "//button[contains(., 'TORNA ALLA HOME')]",
+                  "targetScreenId": "ac02e6fe55c94443b3636657419ad484",
+                  "transition": "PUSH_BACK",
+                  "state": "default"
+                },
+                {
+                  "xpath": "//nav//a[contains(., 'Home')]",
+                  "targetScreenId": "ac02e6fe55c94443b3636657419ad484",
+                  "transition": "NONE",
+                  "state": "default"
+                }
+              ]
+            },
+            "1f46e072bc1545658d7a673e60dee25a": {
+              "links": [
+                {
+                  "xpath": "//button[contains(., 'TORNA ALLA HOME')]",
+                  "targetScreenId": "ac02e6fe55c94443b3636657419ad484",
+                  "transition": "PUSH_BACK",
+                  "state": "default"
+                },
+                {
+                  "xpath": "//nav//a[contains(., 'Home')]",
+                  "targetScreenId": "ac02e6fe55c94443b3636657419ad484",
+                  "transition": "NONE",
+                  "state": "default"
+                },
+                {
+                  "xpath": "//nav//a[contains(., 'Dashboard')]",
+                  "targetScreenId": "3da98e1865984920a51677a762e747d8",
+                  "transition": "NONE",
+                  "state": "default"
+                }
+              ]
+            }
+          },
+          "states": [
+            {
+              "name": "default"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "screenshot": {
+        "name": "projects/360571309152591789/files/4bf083563220428cb4cd820a0fac3842",
+        "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0ugBswvGTCHtbgtr69PuKhF2OkfmFCGXWPZYm0dU03P8N0lVFcBBcHbjVnp8aip7YCRLP1q3LSEXDY_B0jeWiRRHz8fV3UO_tSFz6nKcvaphFbrMhrazU4hz4o7DXmbga8IOPfc90pNcmAXK4WnThVtq9zVxAw0sgw2Ne7nZqmIuNDEJaRYyV-TL5zE3VQKidEzs4mITa2gCf2S_CAm4W-N5UlFodRU3oRgVcvkxw9w4dTjL9a997AQ9"
+      },
+      "htmlCode": {
+        "name": "projects/360571309152591789/files/8ca712847d164eb1beebe11580e4da02",
+        "downloadUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ6Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpZCiVodG1sXzVmNjRiNWY1NmE0MjQwYjJiM2RkN2M3Y2Y5ZDUyM2M0EgsSBxDb3Jfj0RsYAZIBIgoKcHJvamVjdF9pZBIUQhIzNjA1NzEzMDkxNTI1OTE3ODk&filename=&opi=89354086",
+        "mimeType": "text/html"
+      },
+      "id": "3da98e1865984920a51677a762e747d8",
+      "generatedBy": "figaro_agent",
+      "width": "780",
+      "height": "6872",
+      "title": "Dashboard di Validazione",
+      "prompt": "Schermata 2: Dashboard di validazione per 'NOME PROGETTO'. Include: 1. Sintesi dell'idea in alto. 2. Un tachimetro (success score) da 1 a 100 visualizzato come widget circolare high-tech. 3. Analisi di difficoltà in 2 paragrafi con titoli (es. \"Barriere all'ingresso\" e \"Saturazione del mercato\"). 4. Sezione 'User Personas' con 3 profili fittizi (Nome, Ruolo, Descrizione). 5. Tabella 'Competitors' con Top 3 (Nome, Core Business, Punto debole). 6. Verdetto finale prominente: \"VERDETTO: GO\" (in verde) o \"NO GO\" (in rosso). 7. Pulsante \"Indietro\" per tornare alla Home. Stile scuro, moderno, minimal. Tutto in italiano. Nessuna immagine.",
+      "name": "projects/360571309152591789/screens/3da98e1865984920a51677a762e747d8",
+      "theme": {
+        "colorMode": "DARK",
+        "font": "INTER",
+        "roundness": "ROUND_FOUR",
+        "customColor": "#00f0ff",
+        "headlineFont": "INTER",
+        "bodyFont": "INTER",
+        "labelFont": "INTER",
+        "namedColors": {
+          "surface_container_highest": "#353534",
+          "on_error_container": "#ffdad6",
+          "surface_tint": "#00dbe9",
+          "inverse_surface": "#e5e2e1",
+          "on_tertiary": "#3b2f00",
+          "tertiary_container": "#fed639",
+          "on_primary_fixed": "#002022",
+          "tertiary": "#fff5de",
+          "inverse_on_surface": "#313030",
+          "surface_container": "#201f1f",
+          "error": "#ffb4ab",
+          "primary_fixed_dim": "#00dbe9",
+          "background": "#131313",
+          "secondary_fixed": "#e5e2e1",
+          "on_tertiary_container": "#715d00",
+          "on_secondary": "#313030",
+          "primary": "#dbfcff",
+          "outline": "#849495",
+          "on_background": "#e5e2e1",
+          "on_primary_container": "#006970",
+          "secondary_container": "#474746",
+          "outline_variant": "#3b494b",
+          "on_error": "#690005",
+          "secondary_fixed_dim": "#c8c6c5",
+          "on_surface_variant": "#b9cacb",
+          "surface_container_low": "#1c1b1b",
+          "on_primary": "#00363a",
+          "primary_fixed": "#7df4ff",
+          "primary_container": "#00f0ff",
+          "on_surface": "#e5e2e1",
+          "on_primary_fixed_variant": "#004f54",
+          "on_secondary_container": "#b7b5b4",
+          "tertiary_fixed_dim": "#eac324",
+          "on_tertiary_fixed": "#231b00",
+          "surface_bright": "#3a3939",
+          "on_tertiary_fixed_variant": "#554500",
+          "surface_dim": "#131313",
+          "surface_variant": "#353534",
+          "secondary": "#c8c6c5",
+          "on_secondary_fixed_variant": "#474746",
+          "error_container": "#93000a",
+          "tertiary_fixed": "#ffe179",
+          "on_secondary_fixed": "#1c1b1b",
+          "surface": "#131313",
+          "surface_container_lowest": "#0e0e0e",
+          "inverse_primary": "#006970",
+          "surface_container_high": "#2a2a2a"
+        },
+        "designMd": "---\nname: Cyber-Minimalist Marketing Assistant\ncolors:\n  surface: '#131313'\n  surface-dim: '#131313'\n  surface-bright: '#3a3939'\n  surface-container-lowest: '#0e0e0e'\n  surface-container-low: '#1c1b1b'\n  surface-container: '#201f1f'\n  surface-container-high: '#2a2a2a'\n  surface-container-highest: '#353534'\n  on-surface: '#e5e2e1'\n  on-surface-variant: '#b9cacb'\n  inverse-surface: '#e5e2e1'\n  inverse-on-surface: '#313030'\n  outline: '#849495'\n  outline-variant: '#3b494b'\n  surface-tint: '#00dbe9'\n  primary: '#dbfcff'\n  on-primary: '#00363a'\n  primary-container: '#00f0ff'\n  on-primary-container: '#006970'\n  inverse-primary: '#006970'\n  secondary: '#c8c6c5'\n  on-secondary: '#313030'\n  secondary-container: '#474746'\n  on-secondary-container: '#b7b5b4'\n  tertiary: '#fff5de'\n  on-tertiary: '#3b2f00'\n  tertiary-container: '#fed639'\n  on-tertiary-container: '#715d00'\n  error: '#ffb4ab'\n  on-error: '#690005'\n  error-container: '#93000a'\n  on-error-container: '#ffdad6'\n  primary-fixed: '#7df4ff'\n  primary-fixed-dim: '#00dbe9'\n  on-primary-fixed: '#002022'\n  on-primary-fixed-variant: '#004f54'\n  secondary-fixed: '#e5e2e1'\n  secondary-fixed-dim: '#c8c6c5'\n  on-secondary-fixed: '#1c1b1b'\n  on-secondary-fixed-variant: '#474746'\n  tertiary-fixed: '#ffe179'\n  tertiary-fixed-dim: '#eac324'\n  on-tertiary-fixed: '#231b00'\n  on-tertiary-fixed-variant: '#554500'\n  background: '#131313'\n  on-background: '#e5e2e1'\n  surface-variant: '#353534'\ntypography:\n  display-lg:\n    fontFamily: Inter\n    fontSize: 48px\n    fontWeight: '700'\n    lineHeight: 56px\n    letterSpacing: -0.02em\n  headline-lg:\n    fontFamily: Inter\n    fontSize: 32px\n    fontWeight: '600'\n    lineHeight: 40px\n    letterSpacing: -0.01em\n  headline-lg-mobile:\n    fontFamily: Inter\n    fontSize: 28px\n    fontWeight: '600'\n    lineHeight: 36px\n    letterSpacing: -0.01em\n  body-md:\n    fontFamily: Inter\n    fontSize: 16px\n    fontWeight: '400'\n    lineHeight: 24px\n    letterSpacing: 0em\n  label-sm:\n    fontFamily: Inter\n    fontSize: 12px\n    fontWeight: '600'\n    lineHeight: 16px\n    letterSpacing: 0.05em\n  mono-metrics:\n    fontFamily: JetBrains Mono\n    fontSize: 20px\n    fontWeight: '500'\n    lineHeight: 28px\nrounded:\n  sm: 0.125rem\n  DEFAULT: 0.25rem\n  md: 0.375rem\n  lg: 0.5rem\n  xl: 0.75rem\n  full: 9999px\nspacing:\n  unit: 8px\n  container-max-width: 1200px\n  gutter: 24px\n  margin-mobile: 16px\n  margin-desktop: 40px\n---\n\n## Brand & Style\n\nL'identità di questo design system è radicata in un'estetica **High-Tech Minimalista**, progettata per evocare precisione, velocità e intelligenza artificiale avanzata. Il sistema si rivolge a professionisti del marketing che cercano uno strumento potente ma privo di distrazioni visive.\n\nLo stile combina il **Minimalismo** estremo con accenti **Glassmorphic** e influenze **Cyberpunk raffinate**. L'interfaccia deve apparire come un cruscotto di comando di una tecnologia d'avanguardia: superfici scure profonde, contrasti elevati e un uso chirurgico della luce. L'obiettivo è generare una risposta emotiva di fiducia tecnologica e controllo assoluto sui dati.\n\n## Colors\n\nIl sistema colore è rigorosamente scuro per massimizzare il contrasto e ridurre l'affaticamento visivo. \n\n- **Primary (Electric Blue):** Utilizzato esclusivamente per inviti all'azione (CTA), stati attivi e indicatori di progresso critici. Deve \"vibrare\" contro lo sfondo scuro.\n- **Background (Deep Black):** `#0A0A0A` è la base per tutte le superfici principali, creando un senso di profondità infinita.\n- **Surface (Dark Gray):** `#1A1A1A` e `#2E2E2E` definiscono i livelli dei contenitori e delle card, separandoli dal fondo.\n- **High Contrast:** Il testo primario è bianco puro per una leggibilità impeccabile, mentre il testo secondario utilizza grigi freddi per stabilire una chiara gerarchia visiva.\n\n## Typography\n\nIl sistema utilizza **Inter** come carattere primario per la sua natura sistematica e pulita, garantendo leggibilità su schermi ad alta densità. Per le metriche e i dati tecnici (come nel tachimetro), viene introdotto un carattere monospaziato opzionale per enfatizzare l'aspetto \"data-driven\".\n\nLe gerarchie sono costruite su una scala rigida. I titoli grandi utilizzano un tracking (letter spacing) negativo per un look più editoriale e compatto, mentre le label tecniche utilizzano il maiuscolo con spaziatura espansa per facilitare la scansione rapida delle categorie.\n\n## Layout & Spacing\n\nIl layout segue un modello a **griglia fluida da 12 colonne** su desktop, che si riduce a 4 colonne su mobile. La filosofia spaziale si basa su una scala a 8 pixel, garantendo che ogni elemento sia matematicamente allineato.\n\n- **Margini ampi:** Per preservare il look premium, viene utilizzato molto spazio vuoto (negativo) attorno ai moduli principali.\n- **Contenitori:** Le card e i moduli informativi utilizzano padding interni generosi (24px o 32px) per evitare il sovraffollamento visivo.\n- **Rhythm:** Gli elementi correlati sono raggruppati con spaziature strette (8px, 16px), mentre le sezioni principali sono separate da intervalli ampi (64px, 80px).\n\n## Elevation & Depth\n\nIn questo design system, la profondità non è resa tramite ombre realistiche, ma attraverso **livelli tonali e bagliori atmosferici**:\n\n1.  **Livelli di superficie:** Più un elemento è gerarchicamente importante (o interattivo), più il suo colore di sfondo diventa chiaro (es. da `#0A0A0A` a `#1A1A1A`).\n2.  **Bordi \"Ghost\":** I contenitori utilizzano bordi sottili (1px) con opacità ridotta (bianco al 10%) per definire i limiti senza appesantire la UI.\n3.  **Neon Glow:** Gli elementi attivi o i pulsanti primari emettono un bagliore esterno soffuso (`box-shadow`) del colore primario, simulando una sorgente luminosa su un pannello tecnico.\n4.  **Backdrop Blur:** Per i menu a comparsa o i modali, viene applicato un effetto vetro satinato con sfocatura dello sfondo per mantenere il contesto sottostante.\n\n## Shapes\n\nIl linguaggio delle forme è **razionale e controllato**. Viene adottata una rotondità \"Soft\" (4px - 8px) per ammorbidire l'aspetto tecnico senza renderlo ludico. \n\nI pulsanti e le card utilizzano angoli definiti per comunicare stabilità e precisione architettonica. Le forme circolari sono riservate esclusivamente agli elementi di visualizzazione dati, come il tachimetro e gli indicatori di stato, creando un contrasto geometrico con la struttura ortogonale della griglia.\n\n## Components\n\n- **Glowing Buttons:** I pulsanti primari hanno uno sfondo pieno Electric Blue e un'ombra esterna sfumata dello stesso colore. I pulsanti secondari sono \"ghost\" con bordo sottile.\n- **Sleek Text Areas:** I campi di input sono minimali, con solo una linea inferiore o un bordo sottilissimo. Al focus, la linea brilla di blu elettrico.\n- **Futuristic Cards:** I moduli presentano un leggero gradiente lineare scuro e un bordo superiore più luminoso per simulare il riflesso della luce su un vetro.\n- **Data Visualization (Speedometer):** Il tachimetro deve essere renderizzato con tratti sottili (stroke-width: 2px) e gradienti angolari. La lancetta o l'indicatore di progresso emette un bagliore nel punto di valore corrente.\n- **Chips & Tags:** Piccoli elementi rettangolari con bordi definiti, utilizzati per categorizzare i dati di marketing, con icone monocromatiche minimali.\n- **Status Indicators:** Micro-punti pulsanti per indicare processi IA in tempo reale o connessioni attive.",
+        "colorVariant": "FIDELITY",
+        "overridePrimaryColor": "#00f0ff",
+        "overrideSecondaryColor": "#1a1a1a",
+        "overrideNeutralColor": "#0a0a0a",
+        "spacingScale": 2,
+        "typography": {
+          "display-lg": {
+            "fontFamily": "Inter",
+            "fontSize": "48px",
+            "fontWeight": "700",
+            "lineHeight": "56px",
+            "letterSpacing": "-0.02em"
+          },
+          "body-md": {
+            "fontFamily": "Inter",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "24px",
+            "letterSpacing": "0em"
+          },
+          "label-sm": {
+            "fontFamily": "Inter",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "16px",
+            "letterSpacing": "0.05em"
+          },
+          "mono-metrics": {
+            "fontFamily": "JetBrains Mono",
+            "fontSize": "20px",
+            "fontWeight": "500",
+            "lineHeight": "28px"
+          },
+          "headline-lg-mobile": {
+            "fontFamily": "Inter",
+            "fontSize": "28px",
+            "fontWeight": "600",
+            "lineHeight": "36px",
+            "letterSpacing": "-0.01em"
+          },
+          "headline-lg": {
+            "fontFamily": "Inter",
+            "fontSize": "32px",
+            "fontWeight": "600",
+            "lineHeight": "40px",
+            "letterSpacing": "-0.01em"
+          }
+        },
+        "spacing": {
+          "margin-mobile": "16px",
+          "gutter": "24px",
+          "margin-desktop": "40px",
+          "unit": "8px",
+          "container-max-width": "1200px"
+        },
+        "headlineFontFamily": "Inter",
+        "bodyFontFamily": "Inter",
+        "labelFontFamily": "Inter"
+      },
+      "deviceType": "MOBILE",
+      "screenType": "DESIGN",
+      "screenMetadata": {
+        "agentType": "PRO_AGENT",
+        "status": "COMPLETE"
+      },
+      "designSystem": {
+        "name": "assets/a08599ef1e064f62bcd40ab37e5e25ee",
+        "designSystem": {
+          "displayName": "Cyber-Minimalist Marketing Assistant",
+          "styleGuidelines": "## Brand & Style\n\nL'identità di questo design system è radicata in un'estetica **High-Tech Minimalista**, progettata per evocare precisione, velocità e intelligenza artificiale avanzata. Il sistema si rivolge a professionisti del marketing che cercano uno strumento potente ma privo di distrazioni visive.\n\nLo stile combina il **Minimalismo** estremo con accenti **Glassmorphic** e influenze **Cyberpunk raffinate**. L'interfaccia deve apparire come un cruscotto di comando di una tecnologia d'avanguardia: superfici scure profonde, contrasti elevati e un uso chirurgico della luce. L'obiettivo è generare una risposta emotiva di fiducia tecnologica e controllo assoluto sui dati.\n\n## Layout & Spacing\n\nIl layout segue un modello a **griglia fluida da 12 colonne** su desktop, che si riduce a 4 colonne su mobile. La filosofia spaziale si basa su una scala a 8 pixel, garantendo che ogni elemento sia matematicamente allineato.\n\n- **Margini ampi:** Per preservare il look premium, viene utilizzato molto spazio vuoto (negativo) attorno ai moduli principali.\n- **Contenitori:** Le card e i moduli informativi utilizzano padding interni generosi (24px o 32px) per evitare il sovraffollamento visivo.\n- **Rhythm:** Gli elementi correlati sono raggruppati con spaziature strette (8px, 16px), mentre le sezioni principali sono separate da intervalli ampi (64px, 80px).\n\n## Elevation & Depth\n\nIn questo design system, la profondità non è resa tramite ombre realistiche, ma attraverso **livelli tonali e bagliori atmosferici**:\n\n1.  **Livelli di superficie:** Più un elemento è gerarchicamente importante (o interattivo), più il suo colore di sfondo diventa chiaro (es. da `#0A0A0A` a `#1A1A1A`).\n2.  **Bordi \"Ghost\":** I contenitori utilizzano bordi sottili (1px) con opacità ridotta (bianco al 10%) per definire i limiti senza appesantire la UI.\n3.  **Neon Glow:** Gli elementi attivi o i pulsanti primari emettono un bagliore esterno soffuso (`box-shadow`) del colore primario, simulando una sorgente luminosa su un pannello tecnico.\n4.  **Backdrop Blur:** Per i menu a comparsa o i modali, viene applicato un effetto vetro satinato con sfocatura dello sfondo per mantenere il contesto sottostante.\n\n## Components\n\n- **Glowing Buttons:** I pulsanti primari hanno uno sfondo pieno Electric Blue e un'ombra esterna sfumata dello stesso colore. I pulsanti secondari sono \"ghost\" con bordo sottile.\n- **Sleek Text Areas:** I campi di input sono minimali, con solo una linea inferiore o un bordo sottilissimo. Al focus, la linea brilla di blu elettrico.\n- **Futuristic Cards:** I moduli presentano un leggero gradiente lineare scuro e un bordo superiore più luminoso per simulare il riflesso della luce su un vetro.\n- **Data Visualization (Speedometer):** Il tachimetro deve essere renderizzato con tratti sottili (stroke-width: 2px) e gradienti angolari. La lancetta o l'indicatore di progresso emette un bagliore nel punto di valore corrente.\n- **Chips & Tags:** Piccoli elementi rettangolari con bordi definiti, utilizzati per categorizzare i dati di marketing, con icone monocromatiche minimali.\n- **Status Indicators:** Micro-punti pulsanti per indicare processi IA in tempo reale o connessioni attive.",
+          "theme": {
+            "colorMode": "DARK",
+            "font": "INTER",
+            "roundness": "ROUND_FOUR",
+            "customColor": "#00f0ff",
+            "headlineFont": "INTER",
+            "bodyFont": "INTER",
+            "labelFont": "INTER",
+            "namedColors": {
+              "surface_container": "#201f1f",
+              "error": "#ffb4ab",
+              "primary_fixed_dim": "#00dbe9",
+              "background": "#131313",
+              "on_tertiary_container": "#715d00",
+              "secondary_fixed": "#e5e2e1",
+              "on_secondary": "#313030",
+              "primary": "#dbfcff",
+              "on_background": "#e5e2e1",
+              "outline": "#849495",
+              "on_primary_container": "#006970",
+              "secondary_container": "#474746",
+              "outline_variant": "#3b494b",
+              "on_error_container": "#ffdad6",
+              "surface_container_highest": "#353534",
+              "inverse_surface": "#e5e2e1",
+              "surface_tint": "#00dbe9",
+              "on_tertiary": "#3b2f00",
+              "tertiary_container": "#fed639",
+              "on_primary_fixed": "#002022",
+              "inverse_on_surface": "#313030",
+              "tertiary": "#fff5de",
+              "on_tertiary_fixed_variant": "#554500",
+              "surface_dim": "#131313",
+              "surface_variant": "#353534",
+              "secondary": "#c8c6c5",
+              "on_secondary_fixed_variant": "#474746",
+              "error_container": "#93000a",
+              "tertiary_fixed": "#ffe179",
+              "on_secondary_fixed": "#1c1b1b",
+              "surface": "#131313",
+              "surface_container_lowest": "#0e0e0e",
+              "inverse_primary": "#006970",
+              "surface_container_high": "#2a2a2a",
+              "secondary_fixed_dim": "#c8c6c5",
+              "on_error": "#690005",
+              "surface_container_low": "#1c1b1b",
+              "on_surface_variant": "#b9cacb",
+              "primary_fixed": "#7df4ff",
+              "on_primary": "#00363a",
+              "primary_container": "#00f0ff",
+              "on_surface": "#e5e2e1",
+              "on_primary_fixed_variant": "#004f54",
+              "tertiary_fixed_dim": "#eac324",
+              "on_secondary_container": "#b7b5b4",
+              "on_tertiary_fixed": "#231b00",
+              "surface_bright": "#3a3939"
+            },
+            "designMd": "---\nname: Cyber-Minimalist Marketing Assistant\ncolors:\n  surface: '#131313'\n  surface-dim: '#131313'\n  surface-bright: '#3a3939'\n  surface-container-lowest: '#0e0e0e'\n  surface-container-low: '#1c1b1b'\n  surface-container: '#201f1f'\n  surface-container-high: '#2a2a2a'\n  surface-container-highest: '#353534'\n  on-surface: '#e5e2e1'\n  on-surface-variant: '#b9cacb'\n  inverse-surface: '#e5e2e1'\n  inverse-on-surface: '#313030'\n  outline: '#849495'\n  outline-variant: '#3b494b'\n  surface-tint: '#00dbe9'\n  primary: '#dbfcff'\n  on-primary: '#00363a'\n  primary-container: '#00f0ff'\n  on-primary-container: '#006970'\n  inverse-primary: '#006970'\n  secondary: '#c8c6c5'\n  on-secondary: '#313030'\n  secondary-container: '#474746'\n  on-secondary-container: '#b7b5b4'\n  tertiary: '#fff5de'\n  on-tertiary: '#3b2f00'\n  tertiary-container: '#fed639'\n  on-tertiary-container: '#715d00'\n  error: '#ffb4ab'\n  on-error: '#690005'\n  error-container: '#93000a'\n  on-error-container: '#ffdad6'\n  primary-fixed: '#7df4ff'\n  primary-fixed-dim: '#00dbe9'\n  on-primary-fixed: '#002022'\n  on-primary-fixed-variant: '#004f54'\n  secondary-fixed: '#e5e2e1'\n  secondary-fixed-dim: '#c8c6c5'\n  on-secondary-fixed: '#1c1b1b'\n  on-secondary-fixed-variant: '#474746'\n  tertiary-fixed: '#ffe179'\n  tertiary-fixed-dim: '#eac324'\n  on-tertiary-fixed: '#231b00'\n  on-tertiary-fixed-variant: '#554500'\n  background: '#131313'\n  on-background: '#e5e2e1'\n  surface-variant: '#353534'\ntypography:\n  display-lg:\n    fontFamily: Inter\n    fontSize: 48px\n    fontWeight: '700'\n    lineHeight: 56px\n    letterSpacing: -0.02em\n  headline-lg:\n    fontFamily: Inter\n    fontSize: 32px\n    fontWeight: '600'\n    lineHeight: 40px\n    letterSpacing: -0.01em\n  headline-lg-mobile:\n    fontFamily: Inter\n    fontSize: 28px\n    fontWeight: '600'\n    lineHeight: 36px\n    letterSpacing: -0.01em\n  body-md:\n    fontFamily: Inter\n    fontSize: 16px\n    fontWeight: '400'\n    lineHeight: 24px\n    letterSpacing: 0em\n  label-sm:\n    fontFamily: Inter\n    fontSize: 12px\n    fontWeight: '600'\n    lineHeight: 16px\n    letterSpacing: 0.05em\n  mono-metrics:\n    fontFamily: JetBrains Mono\n    fontSize: 20px\n    fontWeight: '500'\n    lineHeight: 28px\nrounded:\n  sm: 0.125rem\n  DEFAULT: 0.25rem\n  md: 0.375rem\n  lg: 0.5rem\n  xl: 0.75rem\n  full: 9999px\nspacing:\n  unit: 8px\n  container-max-width: 1200px\n  gutter: 24px\n  margin-mobile: 16px\n  margin-desktop: 40px\n---\n\n## Brand & Style\n\nL'identità di questo design system è radicata in un'estetica **High-Tech Minimalista**, progettata per evocare precisione, velocità e intelligenza artificiale avanzata. Il sistema si rivolge a professionisti del marketing che cercano uno strumento potente ma privo di distrazioni visive.\n\nLo stile combina il **Minimalismo** estremo con accenti **Glassmorphic** e influenze **Cyberpunk raffinate**. L'interfaccia deve apparire come un cruscotto di comando di una tecnologia d'avanguardia: superfici scure profonde, contrasti elevati e un uso chirurgico della luce. L'obiettivo è generare una risposta emotiva di fiducia tecnologica e controllo assoluto sui dati.\n\n## Colors\n\nIl sistema colore è rigorosamente scuro per massimizzare il contrasto e ridurre l'affaticamento visivo. \n\n- **Primary (Electric Blue):** Utilizzato esclusivamente per inviti all'azione (CTA), stati attivi e indicatori di progresso critici. Deve \"vibrare\" contro lo sfondo scuro.\n- **Background (Deep Black):** `#0A0A0A` è la base per tutte le superfici principali, creando un senso di profondità infinita.\n- **Surface (Dark Gray):** `#1A1A1A` e `#2E2E2E` definiscono i livelli dei contenitori e delle card, separandoli dal fondo.\n- **High Contrast:** Il testo primario è bianco puro per una leggibilità impeccabile, mentre il testo secondario utilizza grigi freddi per stabilire una chiara gerarchia visiva.\n\n## Typography\n\nIl sistema utilizza **Inter** come carattere primario per la sua natura sistematica e pulita, garantendo leggibilità su schermi ad alta densità. Per le metriche e i dati tecnici (come nel tachimetro), viene introdotto un carattere monospaziato opzionale per enfatizzare l'aspetto \"data-driven\".\n\nLe gerarchie sono costruite su una scala rigida. I titoli grandi utilizzano un tracking (letter spacing) negativo per un look più editoriale e compatto, mentre le label tecniche utilizzano il maiuscolo con spaziatura espansa per facilitare la scansione rapida delle categorie.\n\n## Layout & Spacing\n\nIl layout segue un modello a **griglia fluida da 12 colonne** su desktop, che si riduce a 4 colonne su mobile. La filosofia spaziale si basa su una scala a 8 pixel, garantendo che ogni elemento sia matematicamente allineato.\n\n- **Margini ampi:** Per preservare il look premium, viene utilizzato molto spazio vuoto (negativo) attorno ai moduli principali.\n- **Contenitori:** Le card e i moduli informativi utilizzano padding interni generosi (24px o 32px) per evitare il sovraffollamento visivo.\n- **Rhythm:** Gli elementi correlati sono raggruppati con spaziature strette (8px, 16px), mentre le sezioni principali sono separate da intervalli ampi (64px, 80px).\n\n## Elevation & Depth\n\nIn questo design system, la profondità non è resa tramite ombre realistiche, ma attraverso **livelli tonali e bagliori atmosferici**:\n\n1.  **Livelli di superficie:** Più un elemento è gerarchicamente importante (o interattivo), più il suo colore di sfondo diventa chiaro (es. da `#0A0A0A` a `#1A1A1A`).\n2.  **Bordi \"Ghost\":** I contenitori utilizzano bordi sottili (1px) con opacità ridotta (bianco al 10%) per definire i limiti senza appesantire la UI.\n3.  **Neon Glow:** Gli elementi attivi o i pulsanti primari emettono un bagliore esterno soffuso (`box-shadow`) del colore primario, simulando una sorgente luminosa su un pannello tecnico.\n4.  **Backdrop Blur:** Per i menu a comparsa o i modali, viene applicato un effetto vetro satinato con sfocatura dello sfondo per mantenere il contesto sottostante.\n\n## Shapes\n\nIl linguaggio delle forme è **razionale e controllato**. Viene adottata una rotondità \"Soft\" (4px - 8px) per ammorbidire l'aspetto tecnico senza renderlo ludico. \n\nI pulsanti e le card utilizzano angoli definiti per comunicare stabilità e precisione architettonica. Le forme circolari sono riservate esclusivamente agli elementi di visualizzazione dati, come il tachimetro e gli indicatori di stato, creando un contrasto geometrico con la struttura ortogonale della griglia.\n\n## Components\n\n- **Glowing Buttons:** I pulsanti primari hanno uno sfondo pieno Electric Blue e un'ombra esterna sfumata dello stesso colore. I pulsanti secondari sono \"ghost\" con bordo sottile.\n- **Sleek Text Areas:** I campi di input sono minimali, con solo una linea inferiore o un bordo sottilissimo. Al focus, la linea brilla di blu elettrico.\n- **Futuristic Cards:** I moduli presentano un leggero gradiente lineare scuro e un bordo superiore più luminoso per simulare il riflesso della luce su un vetro.\n- **Data Visualization (Speedometer):** Il tachimetro deve essere renderizzato con tratti sottili (stroke-width: 2px) e gradienti angolari. La lancetta o l'indicatore di progresso emette un bagliore nel punto di valore corrente.\n- **Chips & Tags:** Piccoli elementi rettangolari con bordi definiti, utilizzati per categorizzare i dati di marketing, con icone monocromatiche minimali.\n- **Status Indicators:** Micro-punti pulsanti per indicare processi IA in tempo reale o connessioni attive.",
+            "colorVariant": "FIDELITY",
+            "overridePrimaryColor": "#00f0ff",
+            "overrideSecondaryColor": "#1a1a1a",
+            "overrideNeutralColor": "#0a0a0a",
+            "spacingScale": 2,
+            "typography": {
+              "display-lg": {
+                "fontFamily": "Inter",
+                "fontSize": "48px",
+                "fontWeight": "700",
+                "lineHeight": "56px",
+                "letterSpacing": "-0.02em"
+              },
+              "body-md": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "letterSpacing": "0em"
+              },
+              "label-sm": {
+                "fontFamily": "Inter",
+                "fontSize": "12px",
+                "fontWeight": "600",
+                "lineHeight": "16px",
+                "letterSpacing": "0.05em"
+              },
+              "mono-metrics": {
+                "fontFamily": "JetBrains Mono",
+                "fontSize": "20px",
+                "fontWeight": "500",
+                "lineHeight": "28px"
+              },
+              "headline-lg-mobile": {
+                "fontFamily": "Inter",
+                "fontSize": "28px",
+                "fontWeight": "600",
+                "lineHeight": "36px",
+                "letterSpacing": "-0.01em"
+              },
+              "headline-lg": {
+                "fontFamily": "Inter",
+                "fontSize": "32px",
+                "fontWeight": "600",
+                "lineHeight": "40px",
+                "letterSpacing": "-0.01em"
+              }
+            },
+            "spacing": {
+              "container-max-width": "1200px",
+              "margin-mobile": "16px",
+              "gutter": "24px",
+              "margin-desktop": "40px",
+              "unit": "8px"
+            },
+            "headlineFontFamily": "Inter",
+            "bodyFontFamily": "Inter",
+            "labelFontFamily": "Inter"
+          }
+        },
+        "version": "1"
+      }
+    },
+    {
+      "screenshot": {
+        "name": "projects/360571309152591789/files/2c27fe15b4274f75bcc20e2d0c242f01",
+        "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0ug9QSSvr2yqZF2kR2A4Ik6a_JgAHQxZavI2rofdwU6Zo6gnO4n5XyRI2YyhDSZ-v57EtS0Tp5l-L7Omj9VwIoNFTBhEGkLWBdFPltfIy8s128kdffwycyKjoSIumO3YmCMsu3W7oMmC3lmxi8HwIcWqMG-V4d1mrFGcSTO4ZwbiXYBJFwBLHurhg2MIzvZ55Q7nNPHzgLaMOc24vbEPmac1ROBhg6aF8sqoGTWcPXi_mqyvlUy_M2IiNA"
+      },
+      "htmlCode": {
+        "name": "projects/360571309152591789/files/8ff07886e4194bd7b9ce9066fc890140",
+        "downloadUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ6Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpZCiVodG1sXzU5MjRkZDU4NDhiMDQ1NWNhMjIwY2M4ODc3MmE2ZjNlEgsSBxDb3Jfj0RsYAZIBIgoKcHJvamVjdF9pZBIUQhIzNjA1NzEzMDkxNTI1OTE3ODk&filename=&opi=89354086",
+        "mimeType": "text/html"
+      },
+      "id": "682587a2d2d447408166f5e479c8da3d",
+      "generatedBy": "HatterAgent",
+      "width": "780",
+      "height": "6888",
+      "title": "Dashboard Pro-Youth Style",
+      "prompt": "Apply the new \"Youthful Professional\" style from {{DATA:DESIGN_SYSTEM:DESIGN_SYSTEM_6}} to this dashboard. \n\nKey changes:\n1. Typography: Use the updated fonts and hierarchy. Bold headings with a bit more personality.\n2. Cards: Update card containers to have a larger corner radius (e.g., rounded-2xl or 16px) and apply a subtle backdrop-blur (glassmorphism) effect. Use a slightly lighter surface-container color for depth.\n3. Gradients: Soften the cyan accents with subtle gradients rather than solid neon.\n4. Success Score: Maintain the radial animation but refine the aesthetics to match the new professional-yet-fresh vibe.\n5. Personas & Competitors: Refine these sections with cleaner borders, better spacing, and a modern \"bento-box\" or list-style layout that feels premium.\n6. Verdict: Keep the \"GO\" prominent but style it with a modern gradient and elegant shadow.\n7. NAVIGATION: Use the predicted components {{DATA:COMPONENTS:COMPONENTS_7}} for the TopAppBar and BottomNavBar.\n8. PRESERVE: All existing Italian text and the animated logic for the gauge.",
+      "name": "projects/360571309152591789/screens/682587a2d2d447408166f5e479c8da3d",
+      "theme": {
+        "colorMode": "DARK",
+        "font": "PLUS_JAKARTA_SANS",
+        "roundness": "ROUND_EIGHT",
+        "customColor": "#00f0ff",
+        "headlineFont": "PLUS_JAKARTA_SANS",
+        "bodyFont": "INTER",
+        "labelFont": "JETBRAINS_MONO",
+        "namedColors": {
+          "surface_bright": "#393939",
+          "on_tertiary_fixed": "#231b00",
+          "on_secondary_container": "#ddcdff",
+          "tertiary_fixed_dim": "#eac324",
+          "on_surface": "#e5e2e1",
+          "primary_container": "#00f0ff",
+          "on_primary_fixed_variant": "#004f54",
+          "secondary_fixed_dim": "#d1bcff",
+          "on_error": "#690005",
+          "on_primary": "#00363a",
+          "primary_fixed": "#7df4ff",
+          "on_surface_variant": "#b9cacb",
+          "surface_container_low": "#1c1b1b",
+          "on_secondary_fixed": "#23005b",
+          "surface": "#131313",
+          "surface_container_lowest": "#0e0e0e",
+          "inverse_primary": "#006970",
+          "surface_container_high": "#2a2a2a",
+          "on_secondary_fixed_variant": "#5700c9",
+          "secondary": "#d1bcff",
+          "tertiary_fixed": "#ffe179",
+          "error_container": "#93000a",
+          "on_tertiary_fixed_variant": "#554500",
+          "surface_variant": "#353534",
+          "surface_dim": "#131313",
+          "inverse_on_surface": "#313030",
+          "tertiary": "#fff5de",
+          "on_primary_fixed": "#002022",
+          "on_tertiary": "#3b2f00",
+          "tertiary_container": "#fed639",
+          "surface_container_highest": "#353534",
+          "on_error_container": "#ffdad6",
+          "inverse_surface": "#e5e2e1",
+          "surface_tint": "#00dbe9",
+          "secondary_container": "#7000ff",
+          "on_primary_container": "#006970",
+          "outline": "#849495",
+          "on_background": "#e5e2e1",
+          "outline_variant": "#3b494b",
+          "on_secondary": "#3c0090",
+          "primary": "#dbfcff",
+          "secondary_fixed": "#e9ddff",
+          "on_tertiary_container": "#715d00",
+          "error": "#ffb4ab",
+          "primary_fixed_dim": "#00dbe9",
+          "surface_container": "#201f1f",
+          "background": "#131313"
+        },
+        "designMd": "---\nname: Kinetic Noir\ncolors:\n  surface: '#131313'\n  surface-dim: '#131313'\n  surface-bright: '#393939'\n  surface-container-lowest: '#0e0e0e'\n  surface-container-low: '#1c1b1b'\n  surface-container: '#201f1f'\n  surface-container-high: '#2a2a2a'\n  surface-container-highest: '#353534'\n  on-surface: '#e5e2e1'\n  on-surface-variant: '#b9cacb'\n  inverse-surface: '#e5e2e1'\n  inverse-on-surface: '#313030'\n  outline: '#849495'\n  outline-variant: '#3b494b'\n  surface-tint: '#00dbe9'\n  primary: '#dbfcff'\n  on-primary: '#00363a'\n  primary-container: '#00f0ff'\n  on-primary-container: '#006970'\n  inverse-primary: '#006970'\n  secondary: '#d1bcff'\n  on-secondary: '#3c0090'\n  secondary-container: '#7000ff'\n  on-secondary-container: '#ddcdff'\n  tertiary: '#fff5de'\n  on-tertiary: '#3b2f00'\n  tertiary-container: '#fed639'\n  on-tertiary-container: '#715d00'\n  error: '#ffb4ab'\n  on-error: '#690005'\n  error-container: '#93000a'\n  on-error-container: '#ffdad6'\n  primary-fixed: '#7df4ff'\n  primary-fixed-dim: '#00dbe9'\n  on-primary-fixed: '#002022'\n  on-primary-fixed-variant: '#004f54'\n  secondary-fixed: '#e9ddff'\n  secondary-fixed-dim: '#d1bcff'\n  on-secondary-fixed: '#23005b'\n  on-secondary-fixed-variant: '#5700c9'\n  tertiary-fixed: '#ffe179'\n  tertiary-fixed-dim: '#eac324'\n  on-tertiary-fixed: '#231b00'\n  on-tertiary-fixed-variant: '#554500'\n  background: '#131313'\n  on-background: '#e5e2e1'\n  surface-variant: '#353534'\ntypography:\n  display-lg:\n    fontFamily: Plus Jakarta Sans\n    fontSize: 48px\n    fontWeight: '800'\n    lineHeight: '1.1'\n    letterSpacing: -0.02em\n  display-lg-mobile:\n    fontFamily: Plus Jakarta Sans\n    fontSize: 32px\n    fontWeight: '800'\n    lineHeight: '1.2'\n    letterSpacing: -0.02em\n  headline-md:\n    fontFamily: Plus Jakarta Sans\n    fontSize: 24px\n    fontWeight: '700'\n    lineHeight: '1.3'\n  body-lg:\n    fontFamily: Inter\n    fontSize: 18px\n    fontWeight: '400'\n    lineHeight: '1.6'\n  body-md:\n    fontFamily: Inter\n    fontSize: 16px\n    fontWeight: '400'\n    lineHeight: '1.5'\n  label-caps:\n    fontFamily: JetBrains Mono\n    fontSize: 12px\n    fontWeight: '600'\n    lineHeight: '1.0'\n    letterSpacing: 0.1em\nrounded:\n  sm: 0.25rem\n  DEFAULT: 0.5rem\n  md: 0.75rem\n  lg: 1rem\n  xl: 1.5rem\n  full: 9999px\nspacing:\n  base: 8px\n  container-max: 1280px\n  gutter: 24px\n  margin-mobile: 16px\n  margin-desktop: 48px\n  stack-sm: 12px\n  stack-md: 24px\n  stack-lg: 48px\n---\n\n## Brand & Style\n\nThe design system evolves the \"Cyber-Minimalist\" aesthetic into a **Youthful Professional** direction. It bridges the gap between high-tech precision and approachable modernism. The personality is confident, energetic, and polished—designed for a generation that values both technical depth and aesthetic fluidness.\n\nThe style is a hybrid of **Minimalism** and **Glassmorphism**, set against a **High-Contrast Dark** foundation. We utilize heavy whitespace (or \"darkspace\") to ensure the UI feels premium and uncluttered. The \"Youthful\" aspect is introduced through dynamic gradients and soft, luminous glow effects that replace the jagged edges of traditional cyberpunk, creating a sophisticated \"digital-first\" atmosphere that remains grounded and professional.\n\n## Colors\n\nThe palette is anchored by a deep, rich black (`#131313`) and an even deeper background (`#0B0B0B`) to provide maximum depth. The core accent is a vibrant Cyan (`#00F0FF`), now paired with a Deep Purple (`#7000FF`) to create sophisticated, modern gradients.\n\nColor application should be surgical:\n- **Primary Accent:** Used for critical actions and active states.\n- **Dynamic Gradients:** Applied to high-impact areas like hero headers, primary buttons, and progress indicators.\n- **Luminosity:** Instead of flat colors, use low-opacity glows and blurs of the primary color to indicate presence and depth without the harshness of neon lines.\n\n## Typography\n\nThe typographic hierarchy is built on contrast. **Plus Jakarta Sans** provides a friendly yet geometric authority for headlines, utilizing \"Extra Bold\" weights to convey confidence. **Inter** handles body copy for maximum readability across all screen densities.\n\n**JetBrains Mono** is used sparingly for labels and metadata to maintain a nod to the system's technical \"Cyber\" roots. Use tight letter-spacing on large headlines to create a compact, \"editorial\" feel, and generous line-height on body text to maintain the professional, airy vibe.\n\n## Layout & Spacing\n\nThis design system uses a **Fluid Grid** model with an 8px base unit. Layouts should prioritize large margins and inner-container padding to evoke a sense of \"luxury tech.\"\n\n- **Desktop:** 12-column grid with 24px gutters. Use asymmetrical layouts (e.g., spanning 8 columns for content and 4 for supplemental info) to increase visual interest.\n- **Mobile:** Single column with 16px side margins. \n- **Vertical Rhythm:** Use the `stack` tokens to maintain consistent spacing between sections. Large `stack-lg` gaps are encouraged between major content blocks to preserve the minimalist aesthetic.\n\n## Elevation & Depth\n\nDepth is achieved through **Glassmorphism** rather than traditional shadows. Surfaces are layered using varying levels of transparency and background blurs.\n\n- **Level 1 (Base):** Solid `#131313` background.\n- **Level 2 (Cards):** Semi-transparent surface (`rgba(26, 26, 26, 0.6)`) with a `20px` backdrop-blur and a subtle `1px` inner border (white at 10% opacity) to catch the \"light.\"\n- **Level 3 (Floating Modals):** Stronger backdrop-blur (`40px`) with a soft, tinted outer glow (`#00F0FF` at 5% opacity, 30px spread) to simulate a light source underneath the element.\n\nAvoid hard drop shadows. Depth should feel like light refracting through thick glass.\n\n## Shapes\n\nThe shape language shifts from sharp, aggressive corners to a **Rounded** profile (`0.5rem` or `8px` base). This slight softening makes the professional environment feel more modern and less \"industrial.\"\n\n- **Buttons & Inputs:** Use the base `8px` radius.\n- **Cards:** Use `rounded-lg` (`16px`) for a more pronounced \"youthful\" container look.\n- **Chips/Badges:** Use `rounded-xl` or full pill-shapes to differentiate them from functional inputs.\n\n## Components\n\n### Buttons\nPrimary buttons use the linear gradient (Cyan to Purple) with white text for maximum pop. Hover states should trigger a soft Cyan outer glow. Secondary buttons use a ghost style: a 1px border with the primary color and a subtle backdrop-blur.\n\n### Cards\nCards are the primary expression of the \"Youthful Professional\" vibe. They must have a subtle `1px` border (`#FFFFFF1A`) and a `backdrop-blur`. Content inside cards should have generous padding (`24px` to `32px`).\n\n### Input Fields\nInputs are dark and recessed. Use `#131313` with a subtle bottom border in the active state featuring the primary gradient. Labels should use the `label-caps` typography style.\n\n### Chips & Tags\nSmall, pill-shaped elements with low-opacity fills of the primary or secondary colors. Text should be high-contrast.\n\n### Progress Indicators\nUtilize the primary gradient. For a more \"dynamic\" feel, add a subtle pulse animation to the leading edge of progress bars using a soft glow effect.",
+        "colorVariant": "FIDELITY",
+        "overridePrimaryColor": "#00f0ff",
+        "overrideSecondaryColor": "#7000ff",
+        "overrideNeutralColor": "#131313",
+        "spacingScale": 2,
+        "typography": {
+          "display-lg": {
+            "fontFamily": "Plus Jakarta Sans",
+            "fontSize": "48px",
+            "fontWeight": "800",
+            "lineHeight": "1.1",
+            "letterSpacing": "-0.02em"
+          },
+          "display-lg-mobile": {
+            "fontFamily": "Plus Jakarta Sans",
+            "fontSize": "32px",
+            "fontWeight": "800",
+            "lineHeight": "1.2",
+            "letterSpacing": "-0.02em"
+          },
+          "body-md": {
+            "fontFamily": "Inter",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "1.5"
+          },
+          "body-lg": {
+            "fontFamily": "Inter",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "lineHeight": "1.6"
+          },
+          "label-caps": {
+            "fontFamily": "JetBrains Mono",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "1.0",
+            "letterSpacing": "0.1em"
+          },
+          "headline-md": {
+            "fontFamily": "Plus Jakarta Sans",
+            "fontSize": "24px",
+            "fontWeight": "700",
+            "lineHeight": "1.3"
+          }
+        },
+        "spacing": {
+          "base": "8px",
+          "stack-md": "24px",
+          "stack-lg": "48px",
+          "container-max": "1280px",
+          "stack-sm": "12px",
+          "margin-desktop": "48px",
+          "gutter": "24px",
+          "margin-mobile": "16px"
+        },
+        "headlineFontFamily": "Plus Jakarta Sans",
+        "bodyFontFamily": "Inter",
+        "labelFontFamily": "Jetbrains Mono"
+      },
+      "deviceType": "MOBILE",
+      "screenType": "DESIGN",
+      "screenMetadata": {
+        "agentType": "PRO_AGENT",
+        "status": "COMPLETE"
+      },
+      "designSystem": {
+        "name": "assets/e9c7469c60c246459917b8f950b58a70",
+        "designSystem": {
+          "displayName": "Kinetic Noir",
+          "styleGuidelines": "## Brand & Style\n\nThe design system evolves the \"Cyber-Minimalist\" aesthetic into a **Youthful Professional** direction. It bridges the gap between high-tech precision and approachable modernism. The personality is confident, energetic, and polished—designed for a generation that values both technical depth and aesthetic fluidness.\n\nThe style is a hybrid of **Minimalism** and **Glassmorphism**, set against a **High-Contrast Dark** foundation. We utilize heavy whitespace (or \"darkspace\") to ensure the UI feels premium and uncluttered. The \"Youthful\" aspect is introduced through dynamic gradients and soft, luminous glow effects that replace the jagged edges of traditional cyberpunk, creating a sophisticated \"digital-first\" atmosphere that remains grounded and professional.\n\n## Layout & Spacing\n\nThis design system uses a **Fluid Grid** model with an 8px base unit. Layouts should prioritize large margins and inner-container padding to evoke a sense of \"luxury tech.\"\n\n- **Desktop:** 12-column grid with 24px gutters. Use asymmetrical layouts (e.g., spanning 8 columns for content and 4 for supplemental info) to increase visual interest.\n- **Mobile:** Single column with 16px side margins. \n- **Vertical Rhythm:** Use the `stack` tokens to maintain consistent spacing between sections. Large `stack-lg` gaps are encouraged between major content blocks to preserve the minimalist aesthetic.\n\n## Elevation & Depth\n\nDepth is achieved through **Glassmorphism** rather than traditional shadows. Surfaces are layered using varying levels of transparency and background blurs.\n\n- **Level 1 (Base):** Solid `#131313` background.\n- **Level 2 (Cards):** Semi-transparent surface (`rgba(26, 26, 26, 0.6)`) with a `20px` backdrop-blur and a subtle `1px` inner border (white at 10% opacity) to catch the \"light.\"\n- **Level 3 (Floating Modals):** Stronger backdrop-blur (`40px`) with a soft, tinted outer glow (`#00F0FF` at 5% opacity, 30px spread) to simulate a light source underneath the element.\n\nAvoid hard drop shadows. Depth should feel like light refracting through thick glass.\n\n## Components\n\n### Buttons\nPrimary buttons use the linear gradient (Cyan to Purple) with white text for maximum pop. Hover states should trigger a soft Cyan outer glow. Secondary buttons use a ghost style: a 1px border with the primary color and a subtle backdrop-blur.\n\n### Cards\nCards are the primary expression of the \"Youthful Professional\" vibe. They must have a subtle `1px` border (`#FFFFFF1A`) and a `backdrop-blur`. Content inside cards should have generous padding (`24px` to `32px`).\n\n### Input Fields\nInputs are dark and recessed. Use `#131313` with a subtle bottom border in the active state featuring the primary gradient. Labels should use the `label-caps` typography style.\n\n### Chips & Tags\nSmall, pill-shaped elements with low-opacity fills of the primary or secondary colors. Text should be high-contrast.\n\n### Progress Indicators\nUtilize the primary gradient. For a more \"dynamic\" feel, add a subtle pulse animation to the leading edge of progress bars using a soft glow effect.",
+          "theme": {
+            "colorMode": "DARK",
+            "font": "PLUS_JAKARTA_SANS",
+            "roundness": "ROUND_EIGHT",
+            "customColor": "#00f0ff",
+            "headlineFont": "PLUS_JAKARTA_SANS",
+            "bodyFont": "INTER",
+            "labelFont": "JETBRAINS_MONO",
+            "namedColors": {
+              "on_tertiary_fixed_variant": "#554500",
+              "surface_dim": "#131313",
+              "surface_variant": "#353534",
+              "secondary": "#d1bcff",
+              "on_secondary_fixed_variant": "#5700c9",
+              "error_container": "#93000a",
+              "tertiary_fixed": "#ffe179",
+              "on_secondary_fixed": "#23005b",
+              "surface_container_lowest": "#0e0e0e",
+              "surface": "#131313",
+              "surface_container_high": "#2a2a2a",
+              "inverse_primary": "#006970",
+              "secondary_fixed_dim": "#d1bcff",
+              "on_error": "#690005",
+              "on_surface_variant": "#b9cacb",
+              "surface_container_low": "#1c1b1b",
+              "primary_fixed": "#7df4ff",
+              "on_primary": "#00363a",
+              "primary_container": "#00f0ff",
+              "on_surface": "#e5e2e1",
+              "on_primary_fixed_variant": "#004f54",
+              "on_secondary_container": "#ddcdff",
+              "tertiary_fixed_dim": "#eac324",
+              "on_tertiary_fixed": "#231b00",
+              "surface_bright": "#393939",
+              "surface_container": "#201f1f",
+              "error": "#ffb4ab",
+              "primary_fixed_dim": "#00dbe9",
+              "background": "#131313",
+              "on_tertiary_container": "#715d00",
+              "secondary_fixed": "#e9ddff",
+              "on_secondary": "#3c0090",
+              "primary": "#dbfcff",
+              "on_background": "#e5e2e1",
+              "outline": "#849495",
+              "on_primary_container": "#006970",
+              "secondary_container": "#7000ff",
+              "outline_variant": "#3b494b",
+              "on_error_container": "#ffdad6",
+              "surface_container_highest": "#353534",
+              "inverse_surface": "#e5e2e1",
+              "surface_tint": "#00dbe9",
+              "on_tertiary": "#3b2f00",
+              "tertiary_container": "#fed639",
+              "on_primary_fixed": "#002022",
+              "inverse_on_surface": "#313030",
+              "tertiary": "#fff5de"
+            },
+            "designMd": "---\nname: Kinetic Noir\ncolors:\n  surface: '#131313'\n  surface-dim: '#131313'\n  surface-bright: '#393939'\n  surface-container-lowest: '#0e0e0e'\n  surface-container-low: '#1c1b1b'\n  surface-container: '#201f1f'\n  surface-container-high: '#2a2a2a'\n  surface-container-highest: '#353534'\n  on-surface: '#e5e2e1'\n  on-surface-variant: '#b9cacb'\n  inverse-surface: '#e5e2e1'\n  inverse-on-surface: '#313030'\n  outline: '#849495'\n  outline-variant: '#3b494b'\n  surface-tint: '#00dbe9'\n  primary: '#dbfcff'\n  on-primary: '#00363a'\n  primary-container: '#00f0ff'\n  on-primary-container: '#006970'\n  inverse-primary: '#006970'\n  secondary: '#d1bcff'\n  on-secondary: '#3c0090'\n  secondary-container: '#7000ff'\n  on-secondary-container: '#ddcdff'\n  tertiary: '#fff5de'\n  on-tertiary: '#3b2f00'\n  tertiary-container: '#fed639'\n  on-tertiary-container: '#715d00'\n  error: '#ffb4ab'\n  on-error: '#690005'\n  error-container: '#93000a'\n  on-error-container: '#ffdad6'\n  primary-fixed: '#7df4ff'\n  primary-fixed-dim: '#00dbe9'\n  on-primary-fixed: '#002022'\n  on-primary-fixed-variant: '#004f54'\n  secondary-fixed: '#e9ddff'\n  secondary-fixed-dim: '#d1bcff'\n  on-secondary-fixed: '#23005b'\n  on-secondary-fixed-variant: '#5700c9'\n  tertiary-fixed: '#ffe179'\n  tertiary-fixed-dim: '#eac324'\n  on-tertiary-fixed: '#231b00'\n  on-tertiary-fixed-variant: '#554500'\n  background: '#131313'\n  on-background: '#e5e2e1'\n  surface-variant: '#353534'\ntypography:\n  display-lg:\n    fontFamily: Plus Jakarta Sans\n    fontSize: 48px\n    fontWeight: '800'\n    lineHeight: '1.1'\n    letterSpacing: -0.02em\n  display-lg-mobile:\n    fontFamily: Plus Jakarta Sans\n    fontSize: 32px\n    fontWeight: '800'\n    lineHeight: '1.2'\n    letterSpacing: -0.02em\n  headline-md:\n    fontFamily: Plus Jakarta Sans\n    fontSize: 24px\n    fontWeight: '700'\n    lineHeight: '1.3'\n  body-lg:\n    fontFamily: Inter\n    fontSize: 18px\n    fontWeight: '400'\n    lineHeight: '1.6'\n  body-md:\n    fontFamily: Inter\n    fontSize: 16px\n    fontWeight: '400'\n    lineHeight: '1.5'\n  label-caps:\n    fontFamily: JetBrains Mono\n    fontSize: 12px\n    fontWeight: '600'\n    lineHeight: '1.0'\n    letterSpacing: 0.1em\nrounded:\n  sm: 0.25rem\n  DEFAULT: 0.5rem\n  md: 0.75rem\n  lg: 1rem\n  xl: 1.5rem\n  full: 9999px\nspacing:\n  base: 8px\n  container-max: 1280px\n  gutter: 24px\n  margin-mobile: 16px\n  margin-desktop: 48px\n  stack-sm: 12px\n  stack-md: 24px\n  stack-lg: 48px\n---\n\n## Brand & Style\n\nThe design system evolves the \"Cyber-Minimalist\" aesthetic into a **Youthful Professional** direction. It bridges the gap between high-tech precision and approachable modernism. The personality is confident, energetic, and polished—designed for a generation that values both technical depth and aesthetic fluidness.\n\nThe style is a hybrid of **Minimalism** and **Glassmorphism**, set against a **High-Contrast Dark** foundation. We utilize heavy whitespace (or \"darkspace\") to ensure the UI feels premium and uncluttered. The \"Youthful\" aspect is introduced through dynamic gradients and soft, luminous glow effects that replace the jagged edges of traditional cyberpunk, creating a sophisticated \"digital-first\" atmosphere that remains grounded and professional.\n\n## Colors\n\nThe palette is anchored by a deep, rich black (`#131313`) and an even deeper background (`#0B0B0B`) to provide maximum depth. The core accent is a vibrant Cyan (`#00F0FF`), now paired with a Deep Purple (`#7000FF`) to create sophisticated, modern gradients.\n\nColor application should be surgical:\n- **Primary Accent:** Used for critical actions and active states.\n- **Dynamic Gradients:** Applied to high-impact areas like hero headers, primary buttons, and progress indicators.\n- **Luminosity:** Instead of flat colors, use low-opacity glows and blurs of the primary color to indicate presence and depth without the harshness of neon lines.\n\n## Typography\n\nThe typographic hierarchy is built on contrast. **Plus Jakarta Sans** provides a friendly yet geometric authority for headlines, utilizing \"Extra Bold\" weights to convey confidence. **Inter** handles body copy for maximum readability across all screen densities.\n\n**JetBrains Mono** is used sparingly for labels and metadata to maintain a nod to the system's technical \"Cyber\" roots. Use tight letter-spacing on large headlines to create a compact, \"editorial\" feel, and generous line-height on body text to maintain the professional, airy vibe.\n\n## Layout & Spacing\n\nThis design system uses a **Fluid Grid** model with an 8px base unit. Layouts should prioritize large margins and inner-container padding to evoke a sense of \"luxury tech.\"\n\n- **Desktop:** 12-column grid with 24px gutters. Use asymmetrical layouts (e.g., spanning 8 columns for content and 4 for supplemental info) to increase visual interest.\n- **Mobile:** Single column with 16px side margins. \n- **Vertical Rhythm:** Use the `stack` tokens to maintain consistent spacing between sections. Large `stack-lg` gaps are encouraged between major content blocks to preserve the minimalist aesthetic.\n\n## Elevation & Depth\n\nDepth is achieved through **Glassmorphism** rather than traditional shadows. Surfaces are layered using varying levels of transparency and background blurs.\n\n- **Level 1 (Base):** Solid `#131313` background.\n- **Level 2 (Cards):** Semi-transparent surface (`rgba(26, 26, 26, 0.6)`) with a `20px` backdrop-blur and a subtle `1px` inner border (white at 10% opacity) to catch the \"light.\"\n- **Level 3 (Floating Modals):** Stronger backdrop-blur (`40px`) with a soft, tinted outer glow (`#00F0FF` at 5% opacity, 30px spread) to simulate a light source underneath the element.\n\nAvoid hard drop shadows. Depth should feel like light refracting through thick glass.\n\n## Shapes\n\nThe shape language shifts from sharp, aggressive corners to a **Rounded** profile (`0.5rem` or `8px` base). This slight softening makes the professional environment feel more modern and less \"industrial.\"\n\n- **Buttons & Inputs:** Use the base `8px` radius.\n- **Cards:** Use `rounded-lg` (`16px`) for a more pronounced \"youthful\" container look.\n- **Chips/Badges:** Use `rounded-xl` or full pill-shapes to differentiate them from functional inputs.\n\n## Components\n\n### Buttons\nPrimary buttons use the linear gradient (Cyan to Purple) with white text for maximum pop. Hover states should trigger a soft Cyan outer glow. Secondary buttons use a ghost style: a 1px border with the primary color and a subtle backdrop-blur.\n\n### Cards\nCards are the primary expression of the \"Youthful Professional\" vibe. They must have a subtle `1px` border (`#FFFFFF1A`) and a `backdrop-blur`. Content inside cards should have generous padding (`24px` to `32px`).\n\n### Input Fields\nInputs are dark and recessed. Use `#131313` with a subtle bottom border in the active state featuring the primary gradient. Labels should use the `label-caps` typography style.\n\n### Chips & Tags\nSmall, pill-shaped elements with low-opacity fills of the primary or secondary colors. Text should be high-contrast.\n\n### Progress Indicators\nUtilize the primary gradient. For a more \"dynamic\" feel, add a subtle pulse animation to the leading edge of progress bars using a soft glow effect.",
+            "colorVariant": "FIDELITY",
+            "overridePrimaryColor": "#00f0ff",
+            "overrideSecondaryColor": "#7000ff",
+            "overrideNeutralColor": "#131313",
+            "spacingScale": 2,
+            "typography": {
+              "body-md": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "1.5"
+              },
+              "display-lg": {
+                "fontFamily": "Plus Jakarta Sans",
+                "fontSize": "48px",
+                "fontWeight": "800",
+                "lineHeight": "1.1",
+                "letterSpacing": "-0.02em"
+              },
+              "display-lg-mobile": {
+                "fontFamily": "Plus Jakarta Sans",
+                "fontSize": "32px",
+                "fontWeight": "800",
+                "lineHeight": "1.2",
+                "letterSpacing": "-0.02em"
+              },
+              "body-lg": {
+                "fontFamily": "Inter",
+                "fontSize": "18px",
+                "fontWeight": "400",
+                "lineHeight": "1.6"
+              },
+              "headline-md": {
+                "fontFamily": "Plus Jakarta Sans",
+                "fontSize": "24px",
+                "fontWeight": "700",
+                "lineHeight": "1.3"
+              },
+              "label-caps": {
+                "fontFamily": "JetBrains Mono",
+                "fontSize": "12px",
+                "fontWeight": "600",
+                "lineHeight": "1.0",
+                "letterSpacing": "0.1em"
+              }
+            },
+            "spacing": {
+              "margin-desktop": "48px",
+              "gutter": "24px",
+              "margin-mobile": "16px",
+              "container-max": "1280px",
+              "stack-sm": "12px",
+              "base": "8px",
+              "stack-lg": "48px",
+              "stack-md": "24px"
+            },
+            "headlineFontFamily": "Plus Jakarta Sans",
+            "bodyFontFamily": "Inter",
+            "labelFontFamily": "Jetbrains Mono"
+          }
+        },
+        "version": "1"
+      }
+    },
+    {
+      "screenshot": {
+        "name": "projects/360571309152591789/files/3c1b2e1cfeb04b6f9edbf6ed54007ebc",
+        "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0uiB55qABBoyNlO5H0f9N5kCpRKLR-pohaup9xc0_BjfAfN8QwNezvEMo2A9Lgr4bSWlNn1tzDBHScCQ0XbYPqgonZdAEy55-N6ByxSwQqmYaF_35jMPMUNOx_uOTLOh2a0s2fRKj80qdEPSATvOIkDrqsfyhnOFdJBnL-pKrbmm7eQ-jRmHSrcljYYTtGmxVaoGkp5h6F-97Oy612dl-iYhjAHEPEeJ9mss_wA7HGZw4jhVGIRb45bn0A"
+      },
+      "htmlCode": {
+        "name": "projects/360571309152591789/files/1f599a0397094f2086bb015083d5d826",
+        "downloadUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ6Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpZCiVodG1sXzllY2JkM2M5NDMwZjQ2YmZiNDAwNWNiMmQ4NzZlMmE1EgsSBxDb3Jfj0RsYAZIBIgoKcHJvamVjdF9pZBIUQhIzNjA1NzEzMDkxNTI1OTE3ODk&filename=&opi=89354086",
+        "mimeType": "text/html"
+      },
+      "id": "ac02e6fe55c94443b3636657419ad484",
+      "generatedBy": "figaro_agent",
+      "width": "858",
+      "height": "1944",
+      "title": "Home Page",
+      "prompt": "Schermata 1: Home page di 'NOME PROGETTO'. Layout minimalista focalizzato al 100% sull'inserimento dell'idea. Titolo centrale \"NOME PROGETTO\". Sotto il titolo, uno slogan: \"Valida la tua idea di business in pochi secondi.\" Una textarea ampia e pulita con il segnaposto \"Descrivi la tua idea qui...\". Un grande pulsante di conferma con testo \"Valida Idea\". Sfondo scuro high-tech. Nessun altro elemento nella pagina. Tutto in italiano.",
+      "name": "projects/360571309152591789/screens/ac02e6fe55c94443b3636657419ad484",
+      "theme": {
+        "colorMode": "DARK",
+        "font": "INTER",
+        "roundness": "ROUND_FOUR",
+        "customColor": "#00f0ff",
+        "headlineFont": "INTER",
+        "bodyFont": "INTER",
+        "labelFont": "INTER",
+        "namedColors": {
+          "on_tertiary_container": "#715d00",
+          "secondary_fixed": "#e5e2e1",
+          "error": "#ffb4ab",
+          "primary_fixed_dim": "#00dbe9",
+          "surface_container": "#201f1f",
+          "background": "#131313",
+          "on_primary_container": "#006970",
+          "secondary_container": "#474746",
+          "on_background": "#e5e2e1",
+          "outline": "#849495",
+          "outline_variant": "#3b494b",
+          "on_secondary": "#313030",
+          "primary": "#dbfcff",
+          "on_tertiary": "#3b2f00",
+          "tertiary_container": "#fed639",
+          "on_error_container": "#ffdad6",
+          "surface_container_highest": "#353534",
+          "inverse_surface": "#e5e2e1",
+          "surface_tint": "#00dbe9",
+          "inverse_on_surface": "#313030",
+          "tertiary": "#fff5de",
+          "on_primary_fixed": "#002022",
+          "on_tertiary_fixed_variant": "#554500",
+          "surface_variant": "#353534",
+          "surface_dim": "#131313",
+          "surface": "#131313",
+          "surface_container_lowest": "#0e0e0e",
+          "on_secondary_fixed": "#1c1b1b",
+          "surface_container_high": "#2a2a2a",
+          "inverse_primary": "#006970",
+          "on_secondary_fixed_variant": "#474746",
+          "secondary": "#c8c6c5",
+          "tertiary_fixed": "#ffe179",
+          "error_container": "#93000a",
+          "on_surface": "#e5e2e1",
+          "primary_container": "#00f0ff",
+          "on_primary_fixed_variant": "#004f54",
+          "on_error": "#690005",
+          "secondary_fixed_dim": "#c8c6c5",
+          "primary_fixed": "#7df4ff",
+          "on_primary": "#00363a",
+          "surface_container_low": "#1c1b1b",
+          "on_surface_variant": "#b9cacb",
+          "surface_bright": "#3a3939",
+          "on_tertiary_fixed": "#231b00",
+          "tertiary_fixed_dim": "#eac324",
+          "on_secondary_container": "#b7b5b4"
+        },
+        "designMd": "---\nname: Cyber-Minimalist Marketing Assistant\ncolors:\n  surface: '#131313'\n  surface-dim: '#131313'\n  surface-bright: '#3a3939'\n  surface-container-lowest: '#0e0e0e'\n  surface-container-low: '#1c1b1b'\n  surface-container: '#201f1f'\n  surface-container-high: '#2a2a2a'\n  surface-container-highest: '#353534'\n  on-surface: '#e5e2e1'\n  on-surface-variant: '#b9cacb'\n  inverse-surface: '#e5e2e1'\n  inverse-on-surface: '#313030'\n  outline: '#849495'\n  outline-variant: '#3b494b'\n  surface-tint: '#00dbe9'\n  primary: '#dbfcff'\n  on-primary: '#00363a'\n  primary-container: '#00f0ff'\n  on-primary-container: '#006970'\n  inverse-primary: '#006970'\n  secondary: '#c8c6c5'\n  on-secondary: '#313030'\n  secondary-container: '#474746'\n  on-secondary-container: '#b7b5b4'\n  tertiary: '#fff5de'\n  on-tertiary: '#3b2f00'\n  tertiary-container: '#fed639'\n  on-tertiary-container: '#715d00'\n  error: '#ffb4ab'\n  on-error: '#690005'\n  error-container: '#93000a'\n  on-error-container: '#ffdad6'\n  primary-fixed: '#7df4ff'\n  primary-fixed-dim: '#00dbe9'\n  on-primary-fixed: '#002022'\n  on-primary-fixed-variant: '#004f54'\n  secondary-fixed: '#e5e2e1'\n  secondary-fixed-dim: '#c8c6c5'\n  on-secondary-fixed: '#1c1b1b'\n  on-secondary-fixed-variant: '#474746'\n  tertiary-fixed: '#ffe179'\n  tertiary-fixed-dim: '#eac324'\n  on-tertiary-fixed: '#231b00'\n  on-tertiary-fixed-variant: '#554500'\n  background: '#131313'\n  on-background: '#e5e2e1'\n  surface-variant: '#353534'\ntypography:\n  display-lg:\n    fontFamily: Inter\n    fontSize: 48px\n    fontWeight: '700'\n    lineHeight: 56px\n    letterSpacing: -0.02em\n  headline-lg:\n    fontFamily: Inter\n    fontSize: 32px\n    fontWeight: '600'\n    lineHeight: 40px\n    letterSpacing: -0.01em\n  headline-lg-mobile:\n    fontFamily: Inter\n    fontSize: 28px\n    fontWeight: '600'\n    lineHeight: 36px\n    letterSpacing: -0.01em\n  body-md:\n    fontFamily: Inter\n    fontSize: 16px\n    fontWeight: '400'\n    lineHeight: 24px\n    letterSpacing: 0em\n  label-sm:\n    fontFamily: Inter\n    fontSize: 12px\n    fontWeight: '600'\n    lineHeight: 16px\n    letterSpacing: 0.05em\n  mono-metrics:\n    fontFamily: JetBrains Mono\n    fontSize: 20px\n    fontWeight: '500'\n    lineHeight: 28px\nrounded:\n  sm: 0.125rem\n  DEFAULT: 0.25rem\n  md: 0.375rem\n  lg: 0.5rem\n  xl: 0.75rem\n  full: 9999px\nspacing:\n  unit: 8px\n  container-max-width: 1200px\n  gutter: 24px\n  margin-mobile: 16px\n  margin-desktop: 40px\n---\n\n## Brand & Style\n\nL'identità di questo design system è radicata in un'estetica **High-Tech Minimalista**, progettata per evocare precisione, velocità e intelligenza artificiale avanzata. Il sistema si rivolge a professionisti del marketing che cercano uno strumento potente ma privo di distrazioni visive.\n\nLo stile combina il **Minimalismo** estremo con accenti **Glassmorphic** e influenze **Cyberpunk raffinate**. L'interfaccia deve apparire come un cruscotto di comando di una tecnologia d'avanguardia: superfici scure profonde, contrasti elevati e un uso chirurgico della luce. L'obiettivo è generare una risposta emotiva di fiducia tecnologica e controllo assoluto sui dati.\n\n## Colors\n\nIl sistema colore è rigorosamente scuro per massimizzare il contrasto e ridurre l'affaticamento visivo. \n\n- **Primary (Electric Blue):** Utilizzato esclusivamente per inviti all'azione (CTA), stati attivi e indicatori di progresso critici. Deve \"vibrare\" contro lo sfondo scuro.\n- **Background (Deep Black):** `#0A0A0A` è la base per tutte le superfici principali, creando un senso di profondità infinita.\n- **Surface (Dark Gray):** `#1A1A1A` e `#2E2E2E` definiscono i livelli dei contenitori e delle card, separandoli dal fondo.\n- **High Contrast:** Il testo primario è bianco puro per una leggibilità impeccabile, mentre il testo secondario utilizza grigi freddi per stabilire una chiara gerarchia visiva.\n\n## Typography\n\nIl sistema utilizza **Inter** come carattere primario per la sua natura sistematica e pulita, garantendo leggibilità su schermi ad alta densità. Per le metriche e i dati tecnici (come nel tachimetro), viene introdotto un carattere monospaziato opzionale per enfatizzare l'aspetto \"data-driven\".\n\nLe gerarchie sono costruite su una scala rigida. I titoli grandi utilizzano un tracking (letter spacing) negativo per un look più editoriale e compatto, mentre le label tecniche utilizzano il maiuscolo con spaziatura espansa per facilitare la scansione rapida delle categorie.\n\n## Layout & Spacing\n\nIl layout segue un modello a **griglia fluida da 12 colonne** su desktop, che si riduce a 4 colonne su mobile. La filosofia spaziale si basa su una scala a 8 pixel, garantendo che ogni elemento sia matematicamente allineato.\n\n- **Margini ampi:** Per preservare il look premium, viene utilizzato molto spazio vuoto (negativo) attorno ai moduli principali.\n- **Contenitori:** Le card e i moduli informativi utilizzano padding interni generosi (24px o 32px) per evitare il sovraffollamento visivo.\n- **Rhythm:** Gli elementi correlati sono raggruppati con spaziature strette (8px, 16px), mentre le sezioni principali sono separate da intervalli ampi (64px, 80px).\n\n## Elevation & Depth\n\nIn questo design system, la profondità non è resa tramite ombre realistiche, ma attraverso **livelli tonali e bagliori atmosferici**:\n\n1.  **Livelli di superficie:** Più un elemento è gerarchicamente importante (o interattivo), più il suo colore di sfondo diventa chiaro (es. da `#0A0A0A` a `#1A1A1A`).\n2.  **Bordi \"Ghost\":** I contenitori utilizzano bordi sottili (1px) con opacità ridotta (bianco al 10%) per definire i limiti senza appesantire la UI.\n3.  **Neon Glow:** Gli elementi attivi o i pulsanti primari emettono un bagliore esterno soffuso (`box-shadow`) del colore primario, simulando una sorgente luminosa su un pannello tecnico.\n4.  **Backdrop Blur:** Per i menu a comparsa o i modali, viene applicato un effetto vetro satinato con sfocatura dello sfondo per mantenere il contesto sottostante.\n\n## Shapes\n\nIl linguaggio delle forme è **razionale e controllato**. Viene adottata una rotondità \"Soft\" (4px - 8px) per ammorbidire l'aspetto tecnico senza renderlo ludico. \n\nI pulsanti e le card utilizzano angoli definiti per comunicare stabilità e precisione architettonica. Le forme circolari sono riservate esclusivamente agli elementi di visualizzazione dati, come il tachimetro e gli indicatori di stato, creando un contrasto geometrico con la struttura ortogonale della griglia.\n\n## Components\n\n- **Glowing Buttons:** I pulsanti primari hanno uno sfondo pieno Electric Blue e un'ombra esterna sfumata dello stesso colore. I pulsanti secondari sono \"ghost\" con bordo sottile.\n- **Sleek Text Areas:** I campi di input sono minimali, con solo una linea inferiore o un bordo sottilissimo. Al focus, la linea brilla di blu elettrico.\n- **Futuristic Cards:** I moduli presentano un leggero gradiente lineare scuro e un bordo superiore più luminoso per simulare il riflesso della luce su un vetro.\n- **Data Visualization (Speedometer):** Il tachimetro deve essere renderizzato con tratti sottili (stroke-width: 2px) e gradienti angolari. La lancetta o l'indicatore di progresso emette un bagliore nel punto di valore corrente.\n- **Chips & Tags:** Piccoli elementi rettangolari con bordi definiti, utilizzati per categorizzare i dati di marketing, con icone monocromatiche minimali.\n- **Status Indicators:** Micro-punti pulsanti per indicare processi IA in tempo reale o connessioni attive.",
+        "colorVariant": "FIDELITY",
+        "overridePrimaryColor": "#00f0ff",
+        "overrideSecondaryColor": "#1a1a1a",
+        "overrideNeutralColor": "#0a0a0a",
+        "spacingScale": 2,
+        "typography": {
+          "body-md": {
+            "fontFamily": "Inter",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "24px",
+            "letterSpacing": "0em"
+          },
+          "headline-lg": {
+            "fontFamily": "Inter",
+            "fontSize": "32px",
+            "fontWeight": "600",
+            "lineHeight": "40px",
+            "letterSpacing": "-0.01em"
+          },
+          "mono-metrics": {
+            "fontFamily": "JetBrains Mono",
+            "fontSize": "20px",
+            "fontWeight": "500",
+            "lineHeight": "28px"
+          },
+          "label-sm": {
+            "fontFamily": "Inter",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "16px",
+            "letterSpacing": "0.05em"
+          },
+          "headline-lg-mobile": {
+            "fontFamily": "Inter",
+            "fontSize": "28px",
+            "fontWeight": "600",
+            "lineHeight": "36px",
+            "letterSpacing": "-0.01em"
+          },
+          "display-lg": {
+            "fontFamily": "Inter",
+            "fontSize": "48px",
+            "fontWeight": "700",
+            "lineHeight": "56px",
+            "letterSpacing": "-0.02em"
+          }
+        },
+        "spacing": {
+          "unit": "8px",
+          "margin-mobile": "16px",
+          "gutter": "24px",
+          "margin-desktop": "40px",
+          "container-max-width": "1200px"
+        },
+        "headlineFontFamily": "Inter",
+        "bodyFontFamily": "Inter",
+        "labelFontFamily": "Inter"
+      },
+      "deviceType": "MOBILE",
+      "screenType": "DESIGN",
+      "screenMetadata": {
+        "agentType": "PRO_AGENT",
+        "status": "COMPLETE"
+      },
+      "designSystem": {
+        "name": "assets/a08599ef1e064f62bcd40ab37e5e25ee",
+        "designSystem": {
+          "displayName": "Cyber-Minimalist Marketing Assistant",
+          "styleGuidelines": "## Brand & Style\n\nL'identità di questo design system è radicata in un'estetica **High-Tech Minimalista**, progettata per evocare precisione, velocità e intelligenza artificiale avanzata. Il sistema si rivolge a professionisti del marketing che cercano uno strumento potente ma privo di distrazioni visive.\n\nLo stile combina il **Minimalismo** estremo con accenti **Glassmorphic** e influenze **Cyberpunk raffinate**. L'interfaccia deve apparire come un cruscotto di comando di una tecnologia d'avanguardia: superfici scure profonde, contrasti elevati e un uso chirurgico della luce. L'obiettivo è generare una risposta emotiva di fiducia tecnologica e controllo assoluto sui dati.\n\n## Layout & Spacing\n\nIl layout segue un modello a **griglia fluida da 12 colonne** su desktop, che si riduce a 4 colonne su mobile. La filosofia spaziale si basa su una scala a 8 pixel, garantendo che ogni elemento sia matematicamente allineato.\n\n- **Margini ampi:** Per preservare il look premium, viene utilizzato molto spazio vuoto (negativo) attorno ai moduli principali.\n- **Contenitori:** Le card e i moduli informativi utilizzano padding interni generosi (24px o 32px) per evitare il sovraffollamento visivo.\n- **Rhythm:** Gli elementi correlati sono raggruppati con spaziature strette (8px, 16px), mentre le sezioni principali sono separate da intervalli ampi (64px, 80px).\n\n## Elevation & Depth\n\nIn questo design system, la profondità non è resa tramite ombre realistiche, ma attraverso **livelli tonali e bagliori atmosferici**:\n\n1.  **Livelli di superficie:** Più un elemento è gerarchicamente importante (o interattivo), più il suo colore di sfondo diventa chiaro (es. da `#0A0A0A` a `#1A1A1A`).\n2.  **Bordi \"Ghost\":** I contenitori utilizzano bordi sottili (1px) con opacità ridotta (bianco al 10%) per definire i limiti senza appesantire la UI.\n3.  **Neon Glow:** Gli elementi attivi o i pulsanti primari emettono un bagliore esterno soffuso (`box-shadow`) del colore primario, simulando una sorgente luminosa su un pannello tecnico.\n4.  **Backdrop Blur:** Per i menu a comparsa o i modali, viene applicato un effetto vetro satinato con sfocatura dello sfondo per mantenere il contesto sottostante.\n\n## Components\n\n- **Glowing Buttons:** I pulsanti primari hanno uno sfondo pieno Electric Blue e un'ombra esterna sfumata dello stesso colore. I pulsanti secondari sono \"ghost\" con bordo sottile.\n- **Sleek Text Areas:** I campi di input sono minimali, con solo una linea inferiore o un bordo sottilissimo. Al focus, la linea brilla di blu elettrico.\n- **Futuristic Cards:** I moduli presentano un leggero gradiente lineare scuro e un bordo superiore più luminoso per simulare il riflesso della luce su un vetro.\n- **Data Visualization (Speedometer):** Il tachimetro deve essere renderizzato con tratti sottili (stroke-width: 2px) e gradienti angolari. La lancetta o l'indicatore di progresso emette un bagliore nel punto di valore corrente.\n- **Chips & Tags:** Piccoli elementi rettangolari con bordi definiti, utilizzati per categorizzare i dati di marketing, con icone monocromatiche minimali.\n- **Status Indicators:** Micro-punti pulsanti per indicare processi IA in tempo reale o connessioni attive.",
+          "theme": {
+            "colorMode": "DARK",
+            "font": "INTER",
+            "roundness": "ROUND_FOUR",
+            "customColor": "#00f0ff",
+            "headlineFont": "INTER",
+            "bodyFont": "INTER",
+            "labelFont": "INTER",
+            "namedColors": {
+              "on_tertiary": "#3b2f00",
+              "tertiary_container": "#fed639",
+              "on_error_container": "#ffdad6",
+              "surface_container_highest": "#353534",
+              "inverse_surface": "#e5e2e1",
+              "surface_tint": "#00dbe9",
+              "inverse_on_surface": "#313030",
+              "tertiary": "#fff5de",
+              "on_primary_fixed": "#002022",
+              "on_tertiary_container": "#715d00",
+              "secondary_fixed": "#e5e2e1",
+              "error": "#ffb4ab",
+              "primary_fixed_dim": "#00dbe9",
+              "surface_container": "#201f1f",
+              "background": "#131313",
+              "on_primary_container": "#006970",
+              "secondary_container": "#474746",
+              "on_background": "#e5e2e1",
+              "outline": "#849495",
+              "outline_variant": "#3b494b",
+              "on_secondary": "#313030",
+              "primary": "#dbfcff",
+              "on_surface": "#e5e2e1",
+              "primary_container": "#00f0ff",
+              "on_primary_fixed_variant": "#004f54",
+              "secondary_fixed_dim": "#c8c6c5",
+              "on_error": "#690005",
+              "on_primary": "#00363a",
+              "primary_fixed": "#7df4ff",
+              "on_surface_variant": "#b9cacb",
+              "surface_container_low": "#1c1b1b",
+              "surface_bright": "#3a3939",
+              "on_tertiary_fixed": "#231b00",
+              "on_secondary_container": "#b7b5b4",
+              "tertiary_fixed_dim": "#eac324",
+              "on_tertiary_fixed_variant": "#554500",
+              "surface_variant": "#353534",
+              "surface_dim": "#131313",
+              "surface_container_lowest": "#0e0e0e",
+              "surface": "#131313",
+              "on_secondary_fixed": "#1c1b1b",
+              "surface_container_high": "#2a2a2a",
+              "inverse_primary": "#006970",
+              "on_secondary_fixed_variant": "#474746",
+              "secondary": "#c8c6c5",
+              "tertiary_fixed": "#ffe179",
+              "error_container": "#93000a"
+            },
+            "designMd": "---\nname: Cyber-Minimalist Marketing Assistant\ncolors:\n  surface: '#131313'\n  surface-dim: '#131313'\n  surface-bright: '#3a3939'\n  surface-container-lowest: '#0e0e0e'\n  surface-container-low: '#1c1b1b'\n  surface-container: '#201f1f'\n  surface-container-high: '#2a2a2a'\n  surface-container-highest: '#353534'\n  on-surface: '#e5e2e1'\n  on-surface-variant: '#b9cacb'\n  inverse-surface: '#e5e2e1'\n  inverse-on-surface: '#313030'\n  outline: '#849495'\n  outline-variant: '#3b494b'\n  surface-tint: '#00dbe9'\n  primary: '#dbfcff'\n  on-primary: '#00363a'\n  primary-container: '#00f0ff'\n  on-primary-container: '#006970'\n  inverse-primary: '#006970'\n  secondary: '#c8c6c5'\n  on-secondary: '#313030'\n  secondary-container: '#474746'\n  on-secondary-container: '#b7b5b4'\n  tertiary: '#fff5de'\n  on-tertiary: '#3b2f00'\n  tertiary-container: '#fed639'\n  on-tertiary-container: '#715d00'\n  error: '#ffb4ab'\n  on-error: '#690005'\n  error-container: '#93000a'\n  on-error-container: '#ffdad6'\n  primary-fixed: '#7df4ff'\n  primary-fixed-dim: '#00dbe9'\n  on-primary-fixed: '#002022'\n  on-primary-fixed-variant: '#004f54'\n  secondary-fixed: '#e5e2e1'\n  secondary-fixed-dim: '#c8c6c5'\n  on-secondary-fixed: '#1c1b1b'\n  on-secondary-fixed-variant: '#474746'\n  tertiary-fixed: '#ffe179'\n  tertiary-fixed-dim: '#eac324'\n  on-tertiary-fixed: '#231b00'\n  on-tertiary-fixed-variant: '#554500'\n  background: '#131313'\n  on-background: '#e5e2e1'\n  surface-variant: '#353534'\ntypography:\n  display-lg:\n    fontFamily: Inter\n    fontSize: 48px\n    fontWeight: '700'\n    lineHeight: 56px\n    letterSpacing: -0.02em\n  headline-lg:\n    fontFamily: Inter\n    fontSize: 32px\n    fontWeight: '600'\n    lineHeight: 40px\n    letterSpacing: -0.01em\n  headline-lg-mobile:\n    fontFamily: Inter\n    fontSize: 28px\n    fontWeight: '600'\n    lineHeight: 36px\n    letterSpacing: -0.01em\n  body-md:\n    fontFamily: Inter\n    fontSize: 16px\n    fontWeight: '400'\n    lineHeight: 24px\n    letterSpacing: 0em\n  label-sm:\n    fontFamily: Inter\n    fontSize: 12px\n    fontWeight: '600'\n    lineHeight: 16px\n    letterSpacing: 0.05em\n  mono-metrics:\n    fontFamily: JetBrains Mono\n    fontSize: 20px\n    fontWeight: '500'\n    lineHeight: 28px\nrounded:\n  sm: 0.125rem\n  DEFAULT: 0.25rem\n  md: 0.375rem\n  lg: 0.5rem\n  xl: 0.75rem\n  full: 9999px\nspacing:\n  unit: 8px\n  container-max-width: 1200px\n  gutter: 24px\n  margin-mobile: 16px\n  margin-desktop: 40px\n---\n\n## Brand & Style\n\nL'identità di questo design system è radicata in un'estetica **High-Tech Minimalista**, progettata per evocare precisione, velocità e intelligenza artificiale avanzata. Il sistema si rivolge a professionisti del marketing che cercano uno strumento potente ma privo di distrazioni visive.\n\nLo stile combina il **Minimalismo** estremo con accenti **Glassmorphic** e influenze **Cyberpunk raffinate**. L'interfaccia deve apparire come un cruscotto di comando di una tecnologia d'avanguardia: superfici scure profonde, contrasti elevati e un uso chirurgico della luce. L'obiettivo è generare una risposta emotiva di fiducia tecnologica e controllo assoluto sui dati.\n\n## Colors\n\nIl sistema colore è rigorosamente scuro per massimizzare il contrasto e ridurre l'affaticamento visivo. \n\n- **Primary (Electric Blue):** Utilizzato esclusivamente per inviti all'azione (CTA), stati attivi e indicatori di progresso critici. Deve \"vibrare\" contro lo sfondo scuro.\n- **Background (Deep Black):** `#0A0A0A` è la base per tutte le superfici principali, creando un senso di profondità infinita.\n- **Surface (Dark Gray):** `#1A1A1A` e `#2E2E2E` definiscono i livelli dei contenitori e delle card, separandoli dal fondo.\n- **High Contrast:** Il testo primario è bianco puro per una leggibilità impeccabile, mentre il testo secondario utilizza grigi freddi per stabilire una chiara gerarchia visiva.\n\n## Typography\n\nIl sistema utilizza **Inter** come carattere primario per la sua natura sistematica e pulita, garantendo leggibilità su schermi ad alta densità. Per le metriche e i dati tecnici (come nel tachimetro), viene introdotto un carattere monospaziato opzionale per enfatizzare l'aspetto \"data-driven\".\n\nLe gerarchie sono costruite su una scala rigida. I titoli grandi utilizzano un tracking (letter spacing) negativo per un look più editoriale e compatto, mentre le label tecniche utilizzano il maiuscolo con spaziatura espansa per facilitare la scansione rapida delle categorie.\n\n## Layout & Spacing\n\nIl layout segue un modello a **griglia fluida da 12 colonne** su desktop, che si riduce a 4 colonne su mobile. La filosofia spaziale si basa su una scala a 8 pixel, garantendo che ogni elemento sia matematicamente allineato.\n\n- **Margini ampi:** Per preservare il look premium, viene utilizzato molto spazio vuoto (negativo) attorno ai moduli principali.\n- **Contenitori:** Le card e i moduli informativi utilizzano padding interni generosi (24px o 32px) per evitare il sovraffollamento visivo.\n- **Rhythm:** Gli elementi correlati sono raggruppati con spaziature strette (8px, 16px), mentre le sezioni principali sono separate da intervalli ampi (64px, 80px).\n\n## Elevation & Depth\n\nIn questo design system, la profondità non è resa tramite ombre realistiche, ma attraverso **livelli tonali e bagliori atmosferici**:\n\n1.  **Livelli di superficie:** Più un elemento è gerarchicamente importante (o interattivo), più il suo colore di sfondo diventa chiaro (es. da `#0A0A0A` a `#1A1A1A`).\n2.  **Bordi \"Ghost\":** I contenitori utilizzano bordi sottili (1px) con opacità ridotta (bianco al 10%) per definire i limiti senza appesantire la UI.\n3.  **Neon Glow:** Gli elementi attivi o i pulsanti primari emettono un bagliore esterno soffuso (`box-shadow`) del colore primario, simulando una sorgente luminosa su un pannello tecnico.\n4.  **Backdrop Blur:** Per i menu a comparsa o i modali, viene applicato un effetto vetro satinato con sfocatura dello sfondo per mantenere il contesto sottostante.\n\n## Shapes\n\nIl linguaggio delle forme è **razionale e controllato**. Viene adottata una rotondità \"Soft\" (4px - 8px) per ammorbidire l'aspetto tecnico senza renderlo ludico. \n\nI pulsanti e le card utilizzano angoli definiti per comunicare stabilità e precisione architettonica. Le forme circolari sono riservate esclusivamente agli elementi di visualizzazione dati, come il tachimetro e gli indicatori di stato, creando un contrasto geometrico con la struttura ortogonale della griglia.\n\n## Components\n\n- **Glowing Buttons:** I pulsanti primari hanno uno sfondo pieno Electric Blue e un'ombra esterna sfumata dello stesso colore. I pulsanti secondari sono \"ghost\" con bordo sottile.\n- **Sleek Text Areas:** I campi di input sono minimali, con solo una linea inferiore o un bordo sottilissimo. Al focus, la linea brilla di blu elettrico.\n- **Futuristic Cards:** I moduli presentano un leggero gradiente lineare scuro e un bordo superiore più luminoso per simulare il riflesso della luce su un vetro.\n- **Data Visualization (Speedometer):** Il tachimetro deve essere renderizzato con tratti sottili (stroke-width: 2px) e gradienti angolari. La lancetta o l'indicatore di progresso emette un bagliore nel punto di valore corrente.\n- **Chips & Tags:** Piccoli elementi rettangolari con bordi definiti, utilizzati per categorizzare i dati di marketing, con icone monocromatiche minimali.\n- **Status Indicators:** Micro-punti pulsanti per indicare processi IA in tempo reale o connessioni attive.",
+            "colorVariant": "FIDELITY",
+            "overridePrimaryColor": "#00f0ff",
+            "overrideSecondaryColor": "#1a1a1a",
+            "overrideNeutralColor": "#0a0a0a",
+            "spacingScale": 2,
+            "typography": {
+              "body-md": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "letterSpacing": "0em"
+              },
+              "label-sm": {
+                "fontFamily": "Inter",
+                "fontSize": "12px",
+                "fontWeight": "600",
+                "lineHeight": "16px",
+                "letterSpacing": "0.05em"
+              },
+              "mono-metrics": {
+                "fontFamily": "JetBrains Mono",
+                "fontSize": "20px",
+                "fontWeight": "500",
+                "lineHeight": "28px"
+              },
+              "headline-lg-mobile": {
+                "fontFamily": "Inter",
+                "fontSize": "28px",
+                "fontWeight": "600",
+                "lineHeight": "36px",
+                "letterSpacing": "-0.01em"
+              },
+              "headline-lg": {
+                "fontFamily": "Inter",
+                "fontSize": "32px",
+                "fontWeight": "600",
+                "lineHeight": "40px",
+                "letterSpacing": "-0.01em"
+              },
+              "display-lg": {
+                "fontFamily": "Inter",
+                "fontSize": "48px",
+                "fontWeight": "700",
+                "lineHeight": "56px",
+                "letterSpacing": "-0.02em"
+              }
+            },
+            "spacing": {
+              "unit": "8px",
+              "margin-mobile": "16px",
+              "gutter": "24px",
+              "margin-desktop": "40px",
+              "container-max-width": "1200px"
+            },
+            "headlineFontFamily": "Inter",
+            "bodyFontFamily": "Inter",
+            "labelFontFamily": "Inter"
+          }
+        },
+        "version": "1"
+      }
+    }
+  ]
+}
