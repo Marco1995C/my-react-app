@@ -1,5 +1,6 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
+import { useIdea } from '../context/ideacontext';
 import '../styles/DashboardPage.css';
 import mockData from '../../example.js';
 
@@ -15,8 +16,15 @@ import BottomNav from '../components/BottomNav';
 
 export default function DashboardPage() {
   const navigate = useNavigate();
+  const { idea } = useIdea();
   const [dashboardData, setDashboardData] = useState(mockData);
   const [activeTab, setActiveTab] = useState('dashboard');
+
+  useEffect(() => {
+    if (!idea || idea.trim() === '') {
+      navigate('/');
+    }
+  }, [idea, navigate]);
 
   const handleTabChange = (tab) => {
     setActiveTab(tab);
@@ -24,6 +32,11 @@ export default function DashboardPage() {
       navigate('/');
     }
   };
+
+  // Se non c'è l'idea, evita di renderizzare la dashboard durante il re-direct
+  if (!idea || idea.trim() === '') {
+    return null;
+  }
 
   const handleDownloadPdf = () => {
     console.log("Downloading PDF report...");

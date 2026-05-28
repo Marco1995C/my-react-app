@@ -4,6 +4,7 @@ import { createBrowserRouter, RouterProvider } from 'react-router-dom'
 import App from './App.jsx'
 import HomePage from './pages/homepage.jsx'
 import DashboardPage from './pages/dashboardPage.jsx'
+import { IdeaProvider } from './context/ideacontext.jsx'
 import './style.css'
 
 const router = createBrowserRouter([
@@ -25,6 +26,8 @@ const router = createBrowserRouter([
 
 ReactDOM.createRoot(document.getElementById('app')).render(
   <React.StrictMode>
-    <RouterProvider router={router} />
+    <IdeaProvider>
+      <RouterProvider router={router} />
+    </IdeaProvider>
   </React.StrictMode>
 )

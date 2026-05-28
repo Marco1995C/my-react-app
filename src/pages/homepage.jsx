@@ -1,10 +1,15 @@
 import React, { useState, useEffect } from 'react';
+import { useNavigate } from 'react-router-dom';
+import { useIdea } from '../context/ideacontext';
+import Loader from '../components/Loader';
 import '../styles/HomePage.css';
 
 export default function HomePage() {
   const [text, setText] = useState("");
   const [isAnimating, setIsAnimating] = useState(false);
   const [hasError, setHasError] = useState(false);
+  const { setIdea, isLoading, setIsLoading } = useIdea();
+  const navigate = useNavigate();
 
   // Atmospheric effect: Cursor following light pulse (from original script)
   useEffect(() => {
@@ -22,16 +27,24 @@ export default function HomePage() {
     setText(e.target.value);
   };
 
-  const handleValidate = () => {
+  const handleSubmit = (e) => {
+    e.preventDefault();
     if(text.trim() === "") {
         setHasError(true);
         setTimeout(() => setHasError(false), 1000);
         return;
     }
 
+    // Salviamo l'idea nello store globale
+    setIdea(text);
+    // Settiamo isLoading dello store su true
+    setIsLoading(true);
+
     setIsAnimating(true);
     setTimeout(() => {
         setIsAnimating(false);
+        setIsLoading(false);
+        navigate('/dashboard');
     }, 2000);
   };
 
@@ -39,6 +52,8 @@ export default function HomePage() {
 
   return (
     <div className="home-page-wrapper">
+      {isLoading && <Loader message="ANALISI IDEA IN CORSO" />}
+
       {/* Background Decoration */}
       <div className="home-bg-grid"></div>
       <div className="home-blur-top"></div>
@@ -66,51 +81,53 @@ export default function HomePage() {
             <p className="home-subtitle">Valida la tua idea di business in pochi secondi.</p>
           </div>
 
-          {/* Focus Input Area */}
-          <div className="home-input-wrapper group">
-            <div className="home-input-glow"></div>
-            <div className={`home-input-container ${hasError ? 'error-border' : ''}`}>
-              <textarea 
-                id="idea-input"
-                className="home-textarea"
-                placeholder="Descrivi la tua idea qui..."
-                value={text}
-                onChange={handleInput}
-              ></textarea>
-              {/* Micro-interactions visual bar */}
-              <div className="home-progress-bar" style={{ width: `${progress}%` }}></div>
+          <form onSubmit={handleSubmit} className="home-form">
+            {/* Focus Input Area */}
+            <div className="home-input-wrapper group">
+              <div className="home-input-glow"></div>
+              <div className={`home-input-container ${hasError ? 'error-border' : ''}`}>
+                <textarea 
+                  id="idea-input"
+                  className="home-textarea"
+                  placeholder="Descrivi la tua idea qui..."
+                  value={text}
+                  onChange={handleInput}
+                ></textarea>
+                {/* Micro-interactions visual bar */}
+                <div className="home-progress-bar" style={{ width: `${progress}%` }}></div>
+              </div>
             </div>
-          </div>
 
-          {/* Call to Action */}
-          <div className="home-cta-section">
-            <button className="home-validate-btn group" id="validate-btn" onClick={handleValidate}>
-              <div className="home-validate-btn-bg"></div>
-              {isAnimating ? (
-                <span className="home-validate-btn-content">
-                  Analisi in corso...
-                  <svg className="home-spinner" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
-                    <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4" style={{opacity: 0.25}}></circle>
-                    <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z" style={{opacity: 0.75}}></path>
-                  </svg>
-                </span>
-              ) : (
-                <span className="home-validate-btn-content">
-                  Valida Idea
-                  <span className="material-symbols-outlined home-validate-icon" data-icon="bolt">bolt</span>
-                </span>
-              )}
-            </button>
+            {/* Call to Action */}
+            <div className="home-cta-section">
+              <button type="submit" className="home-validate-btn group" id="validate-btn">
+                <div className="home-validate-btn-bg"></div>
+                {isAnimating ? (
+                  <span className="home-validate-btn-content">
+                    Analisi in corso...
+                    <svg className="home-spinner" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                      <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4" style={{opacity: 0.25}}></circle>
+                      <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z" style={{opacity: 0.75}}></path>
+                    </svg>
+                  </span>
+                ) : (
+                  <span className="home-validate-btn-content">
+                    Valida Idea
+                    <span className="material-symbols-outlined home-validate-icon" data-icon="bolt">bolt</span>
+                  </span>
+                )}
+              </button>
 
-            {/* Status micro-indicator */}
-            <div className="home-status-indicator">
-              <span className="home-status-dot-wrapper">
-                <span className="home-status-dot-ping"></span>
-                <span className="home-status-dot"></span>
-              </span>
-              <span className="home-status-text">AI Engine Ready</span>
+              {/* Status micro-indicator */}
+              <div className="home-status-indicator">
+                <span className="home-status-dot-wrapper">
+                  <span className="home-status-dot-ping"></span>
+                  <span className="home-status-dot"></span>
+                </span>
+                <span className="home-status-text">AI Engine Ready</span>
+              </div>
             </div>
-          </div>
+          </form>
         </div>
       </main>
 

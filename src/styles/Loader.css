@@ -1,0 +1,216 @@
+/* src/styles/Loader.css */
+
+.loader-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: #0d0d0d;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  overflow: hidden;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Background Cyber Grid */
+.loader-bg-grid {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: 
+    linear-gradient(to right, rgba(0, 219, 233, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 219, 233, 0.03) 1px, transparent 1px);
+  background-size: 40px 40px;
+  background-position: center;
+  z-index: 1;
+}
+
+/* Cyber Atmospheric Ambient Glow */
+.loader-blur-glow {
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(0, 219, 233, 0.12) 0%, transparent 70%);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+  filter: blur(40px);
+  pointer-events: none;
+}
+
+/* Loader Glassmorphic Card Container */
+.loader-container {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: rgba(26, 26, 26, 0.6);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-top: 1px solid rgba(0, 219, 233, 0.2);
+  padding: 48px 64px;
+  border-radius: 16px;
+  max-width: 420px;
+  width: 85%;
+  text-align: center;
+  box-shadow: 
+    0 24px 48px -12px rgba(0, 0, 0, 0.5),
+    0 0 40px rgba(0, 219, 233, 0.05);
+}
+
+/* Spinner Styles */
+.loader-spinner-wrapper {
+  position: relative;
+  width: 120px;
+  height: 120px;
+  margin-bottom: 32px;
+}
+
+.loader-svg {
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+
+.loader-track {
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.04);
+  stroke-width: 3;
+}
+
+.loader-indicator {
+  fill: none;
+  stroke: #00f0ff;
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-dasharray: 251.2; /* 2 * PI * 40 */
+  stroke-dashoffset: 180;
+  filter: drop-shadow(0 0 6px rgba(0, 240, 255, 0.6));
+  animation: spinProgress 2s ease-in-out infinite;
+  transform-origin: 50% 50%;
+}
+
+.loader-radar {
+  stroke: rgba(0, 240, 255, 0.2);
+  stroke-width: 1;
+  stroke-linecap: round;
+  transform-origin: 50px 50px;
+  animation: radarSweep 3s linear infinite;
+}
+
+/* Pulsing Center Dot */
+.loader-pulse-dot {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 8px;
+  height: 8px;
+  background-color: #00f0ff;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 12px rgba(0, 240, 255, 0.8);
+  animation: pulseDot 1.5s ease-in-out infinite;
+}
+
+/* Technical Details Section */
+.loader-meta {
+  width: 100%;
+}
+
+.loader-status-wrapper {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(0, 240, 255, 0.08);
+  padding: 6px 12px;
+  border-radius: 4px;
+  margin-bottom: 16px;
+  border: 1px solid rgba(0, 240, 255, 0.15);
+}
+
+.loader-status-dot {
+  width: 6px;
+  height: 6px;
+  background-color: #00f0ff;
+  border-radius: 50%;
+  box-shadow: 0 0 8px #00f0ff;
+  animation: pulseDot 1s infinite alternate;
+}
+
+.loader-status-text {
+  font-size: 10px;
+  font-weight: 700;
+  color: #00f0ff;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.loader-message {
+  font-size: 20px;
+  font-weight: 600;
+  color: #e5e2e1;
+  margin: 0 0 16px 0;
+  letter-spacing: -0.01em;
+  min-height: 28px;
+}
+
+.loader-metrics {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  padding-top: 16px;
+  align-items: center;
+}
+
+.loader-metric-item {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-size: 10px;
+  color: #849495;
+  letter-spacing: 0.05em;
+}
+
+/* Animations */
+@keyframes spinProgress {
+  0% {
+    stroke-dashoffset: 251.2;
+    transform: rotate(0deg);
+  }
+  50% {
+    stroke-dashoffset: 80;
+    transform: rotate(360deg);
+  }
+  100% {
+    stroke-dashoffset: 251.2;
+    transform: rotate(720deg);
+  }
+}
+
+@keyframes radarSweep {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes pulseDot {
+  0%, 100% {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: translate(-50%, -50%) scale(1.3);
+    opacity: 0.6;
+  }
+}
