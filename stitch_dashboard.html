@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="it"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>NOME PROGETTO - Dashboard di Validazione</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "outline-variant": "#3b494b",
+                    "on-error": "#690005",
+                    "surface-tint": "#00dbe9",
+                    "outline": "#849495",
+                    "surface-container-high": "#2a2a2a",
+                    "on-primary-fixed": "#002022",
+                    "error-container": "#93000a",
+                    "background": "#131313",
+                    "on-tertiary-fixed": "#231b00",
+                    "error": "#ffb4ab",
+                    "on-secondary": "#313030",
+                    "surface-container": "#201f1f",
+                    "tertiary-fixed": "#ffe179",
+                    "on-tertiary": "#3b2f00",
+                    "primary-fixed": "#7df4ff",
+                    "surface-container-low": "#1c1b1b",
+                    "secondary-fixed-dim": "#c8c6c5",
+                    "surface-bright": "#3a3939",
+                    "primary-fixed-dim": "#00dbe9",
+                    "on-secondary-fixed": "#1c1b1b",
+                    "tertiary": "#fff5de",
+                    "on-primary-container": "#006970",
+                    "inverse-surface": "#e5e2e1",
+                    "secondary-container": "#474746",
+                    "surface": "#131313",
+                    "surface-container-lowest": "#0e0e0e",
+                    "surface-variant": "#353534",
+                    "on-surface": "#e5e2e1",
+                    "on-surface-variant": "#b9cacb",
+                    "on-tertiary-container": "#715d00",
+                    "on-error-container": "#ffdad6",
+                    "on-secondary-container": "#b7b5b4",
+                    "tertiary-fixed-dim": "#eac324",
+                    "tertiary-container": "#fed639",
+                    "inverse-on-surface": "#313030",
+                    "on-tertiary-fixed-variant": "#554500",
+                    "surface-dim": "#131313",
+                    "secondary-fixed": "#e5e2e1",
+                    "primary": "#dbfcff",
+                    "surface-container-highest": "#353534",
+                    "on-background": "#e5e2e1",
+                    "on-primary-fixed-variant": "#004f54",
+                    "secondary": "#c8c6c5",
+                    "on-secondary-fixed-variant": "#474746",
+                    "inverse-primary": "#006970",
+                    "primary-container": "#00f0ff",
+                    "on-primary": "#00363a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "margin-desktop": "40px",
+                    "unit": "8px",
+                    "margin-mobile": "16px",
+                    "container-max-width": "1200px"
+            },
+            "fontFamily": {
+                    "headline-lg-mobile": ["Inter"],
+                    "body-md": ["Inter"],
+                    "display-lg": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "mono-metrics": ["JetBrains Mono"],
+                    "label-sm": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-lg-mobile": ["28px", {"lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "mono-metrics": ["20px", {"lineHeight": "28px", "fontWeight": "500"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(26, 26, 26, 0.6);
+            backdrop-filter: blur(12px);
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            border-left: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .neon-border-glow:focus-within {
+            box-shadow: 0 0 15px rgba(0, 219, 233, 0.4);
+        }
+        .speedometer-svg {
+            transform: rotate(-90deg);
+        }
+        @keyframes pulse-slow {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+        .animate-pulse-slow {
+            animation: pulse-slow 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md min-h-screen pb-24">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full bg-background/80 backdrop-blur-md border-b border-white/10 z-50 flex justify-between items-center px-6 h-16">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="analytics">analytics</span>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile font-bold tracking-tighter text-surface-tint drop-shadow-[0_0_8px_rgba(0,219,233,0.5)]">NOME PROGETTO</h1>
+</div>
+<button class="text-on-surface-variant hover:text-primary-container transition-colors active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="account_circle">account_circle</span>
+</button>
+</header>
+<main class="container mx-auto px-6 pt-24 max-w-container-max-width">
+<!-- Indietro Action -->
+<div class="mb-8">
+<button class="flex items-center gap-2 text-on-surface-variant hover:text-primary-container transition-all group active:scale-95">
+<span class="material-symbols-outlined text-sm" data-icon="arrow_back">arrow_back</span>
+<span class="font-label-sm text-label-sm">TORNA ALLA HOME</span>
+</button>
+</div>
+<!-- Sintesi dell'idea -->
+<section class="glass-card p-8 rounded-xl mb-8 relative overflow-hidden">
+<div class="absolute top-0 right-0 p-4 opacity-10">
+<span class="material-symbols-outlined text-8xl" data-icon="lightbulb">lightbulb</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg mb-4 text-primary-fixed-dim">Sintesi Idea</h2>
+<p class="text-on-surface-variant max-w-3xl leading-relaxed">
+                Piattaforma di analisi predittiva basata su intelligenza artificiale per l'ottimizzazione delle campagne marketing cross-channel, mirata a ridurre il costo per acquisizione (CPA) attraverso l'automazione dei test A/B dinamici e la segmentazione comportamentale in tempo reale.
+            </p>
+</section>
+<!-- High-Tech Grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 mb-8">
+<!-- Success Score Speedometer -->
+<div class="md:col-span-5 lg:col-span-4 glass-card p-8 rounded-xl flex flex-col items-center justify-center text-center">
+<h3 class="font-label-sm text-label-sm text-outline mb-8 tracking-[0.2em]">SUCCESS SCORE</h3>
+<div class="relative w-48 h-48 flex items-center justify-center">
+<svg class="speedometer-svg w-full h-full" viewbox="0 0 100 100">
+<circle class="text-surface-container-highest" cx="50" cy="50" fill="none" r="45" stroke="currentColor" stroke-width="2"></circle>
+<circle class="text-primary-container drop-shadow-[0_0_8px_rgba(0,240,255,0.6)]" cx="50" cy="50" fill="none" r="45" stroke="currentColor" stroke-dasharray="283" stroke-dashoffset="56" stroke-width="3"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center">
+<span class="font-display-lg text-display-lg text-primary-container drop-shadow-[0_0_10px_rgba(0,240,255,0.4)]">82</span>
+<span class="font-label-sm text-label-sm text-outline">Punti / 100</span>
+</div>
+<div class="absolute top-0 animate-pulse-slow">
+<div class="w-1.5 h-1.5 bg-primary-container rounded-full"></div>
+</div>
+</div>
+<div class="mt-6 flex items-center gap-2 bg-primary-container/10 px-4 py-2 rounded-full">
+<span class="material-symbols-outlined text-primary-container text-sm" data-icon="verified">verified</span>
+<span class="text-primary-container font-label-sm text-label-sm">POTENZIALE ELEVATO</span>
+</div>
+</div>
+<!-- Analisi Difficoltà -->
+<div class="md:col-span-7 lg:col-span-8 glass-card p-8 rounded-xl grid grid-cols-1 md:grid-cols-2 gap-8">
+<div>
+<div class="flex items-center gap-3 mb-4">
+<span class="material-symbols-outlined text-tertiary-fixed-dim" data-icon="shield">shield</span>
+<h4 class="font-headline-lg text-headline-lg text-on-surface !text-xl">Barriere all'ingresso</h4>
+</div>
+<p class="text-on-surface-variant text-body-md leading-relaxed">
+                        L'acquisizione di set di dati puliti e conformi al GDPR rappresenta la sfida principale. La necessità di infrastrutture computazionali avanzate richiede un investimento iniziale significativo in GPU e ingegneria dei dati.
+                    </p>
+</div>
+<div>
+<div class="flex items-center gap-3 mb-4">
+<span class="material-symbols-outlined text-tertiary-fixed-dim" data-icon="waves">waves</span>
+<h4 class="font-headline-lg text-headline-lg text-on-surface !text-xl">Saturazione del mercato</h4>
+</div>
+<p class="text-on-surface-variant text-body-md leading-relaxed">
+                        Sebbene il settore MarTech sia affollato, esiste un vuoto per soluzioni "plug-and-play" accessibili alle PMI che non possono permettersi team di data science dedicati. La verticalizzazione su nicchie specifiche è la chiave.
+                    </p>
+</div>
+</div>
+</div>
+<!-- User Personas -->
+<section class="mb-8">
+<h3 class="font-headline-lg text-headline-lg mb-6 text-on-surface">User Personas</h3>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Persona 1 -->
+<div class="glass-card p-6 rounded-xl border-l-4 border-primary-container">
+<div class="w-12 h-12 bg-surface-container-high rounded-lg mb-4 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary-container" data-icon="person">person</span>
+</div>
+<h4 class="font-headline-lg text-headline-lg !text-lg mb-1">Marco Rossi</h4>
+<p class="text-primary-container font-label-sm text-label-sm mb-3">CMO in Scaling Startup</p>
+<p class="text-on-surface-variant text-sm">Cerca di automatizzare il reporting e ridurre gli sprechi di budget nelle campagne Meta/Google senza assumere nuovi analisti.</p>
+</div>
+<!-- Persona 2 -->
+<div class="glass-card p-6 rounded-xl border-l-4 border-primary-container">
+<div class="w-12 h-12 bg-surface-container-high rounded-lg mb-4 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary-container" data-icon="person_4">person_4</span>
+</div>
+<h4 class="font-headline-lg text-headline-lg !text-lg mb-1">Elena Bianchi</h4>
+<p class="text-primary-container font-label-sm text-label-sm mb-3">E-commerce Manager</p>
+<p class="text-on-surface-variant text-sm">Focalizzata sul Lifetime Value (LTV), ha bisogno di prevedere l'abbandono degli utenti prima che avvenga tramite segnali deboli.</p>
+</div>
+<!-- Persona 3 -->
+<div class="glass-card p-6 rounded-xl border-l-4 border-primary-container">
+<div class="w-12 h-12 bg-surface-container-high rounded-lg mb-4 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary-container" data-icon="person_3">person_3</span>
+</div>
+<h4 class="font-headline-lg text-headline-lg !text-lg mb-1">Davide Verdi</h4>
+<p class="text-primary-container font-label-sm text-label-sm mb-3">Agenzia Marketing Freelance</p>
+<p class="text-on-surface-variant text-sm">Gestisce molteplici clienti piccoli e necessita di uno strumento rapido per validare le strategie creative con dati certi.</p>
+</div>
+</div>
+</section>
+<!-- Competitors Table -->
+<section class="glass-card rounded-xl mb-12 overflow-hidden">
+<div class="px-8 py-6 border-b border-white/5 bg-surface-container-low">
+<h3 class="font-headline-lg text-headline-lg !text-xl text-on-surface">Analisi Competitors Top 3</h3>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left">
+<thead>
+<tr class="bg-surface-container-lowest text-outline font-label-sm text-label-sm uppercase tracking-widest">
+<th class="px-8 py-4">Nome</th>
+<th class="px-8 py-4">Core Business</th>
+<th class="px-8 py-4">Punto Debole</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-white/5">
+<tr class="hover:bg-primary-container/5 transition-colors">
+<td class="px-8 py-6 font-bold text-primary-fixed-dim">AdBrain AI</td>
+<td class="px-8 py-6 text-on-surface-variant">Ottimizzazione bidding automatico</td>
+<td class="px-8 py-6 text-error">Estremamente costoso per le PMI</td>
+</tr>
+<tr class="hover:bg-primary-container/5 transition-colors">
+<td class="px-8 py-6 font-bold text-primary-fixed-dim">InsightFlow</td>
+<td class="px-8 py-6 text-on-surface-variant">Data visualization e dashboarding</td>
+<td class="px-8 py-6 text-error">Manca di funzionalità predittive reali</td>
+</tr>
+<tr class="hover:bg-primary-container/5 transition-colors">
+<td class="px-8 py-6 font-bold text-primary-fixed-dim">Segmentify</td>
+<td class="px-8 py-6 text-on-surface-variant">Personalizzazione on-site e email</td>
+<td class="px-8 py-6 text-error">Integrazione complessa con stack legacy</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<!-- Final Verdict -->
+<section class="mb-20">
+<div class="flex flex-col md:flex-row items-center justify-between p-10 rounded-2xl bg-gradient-to-r from-surface-container-low to-background border border-white/10">
+<div class="mb-6 md:mb-0">
+<h3 class="font-label-sm text-label-sm text-outline mb-2 tracking-[0.3em]">ANALISI CONCLUSIVA</h3>
+<div class="flex items-center gap-4">
+<span class="font-display-lg text-display-lg tracking-tight">VERDETTO:</span>
+<span class="font-display-lg text-display-lg text-primary-container drop-shadow-[0_0_15px_rgba(0,240,255,0.6)]">GO</span>
+</div>
+</div>
+<div class="flex gap-4">
+<button class="px-8 py-4 rounded-xl border border-outline-variant text-on-surface hover:bg-surface-container-high transition-all active:scale-95 font-bold">
+                        SCARICA REPORT PDF
+                    </button>
+<button class="px-8 py-4 rounded-xl bg-primary-container text-on-primary-container font-bold shadow-[0_0_20px_rgba(0,240,255,0.4)] hover:shadow-[0_0_30px_rgba(0,240,255,0.6)] transition-all active:scale-95">
+                        INIZIA SVILUPPO
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-20 pb-safe px-4 bg-surface-container-lowest/90 backdrop-blur-xl border-t border-white/5 shadow-[0_-4px_20px_rgba(0,0,0,0.5)]">
+<a class="flex flex-col items-center justify-center text-outline hover:text-primary transition-all active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-label-sm text-label-sm">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-primary-fixed-dim drop-shadow-[0_0_5px_rgba(0,219,233,0.3)] hover:text-primary transition-all active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="query_stats" style="font-variation-settings: 'FILL' 1;">query_stats</span>
+<span class="font-label-sm text-label-sm">Dashboard</span>
+</a>
+<a class="flex flex-col items-center justify-center text-outline hover:text-primary transition-all active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-label-sm text-label-sm">Profilo</span>
+</a>
+</nav>
+<script>
+        // Micro-interazione per lo speedometer al caricamento
+        window.addEventListener('DOMContentLoaded', () => {
+            const circle = document.querySelector('.speedometer-svg circle:nth-child(2)');
+            if(circle) {
+                circle.style.transition = 'stroke-dashoffset 2s cubic-bezier(0.4, 0, 0.2, 1)';
+                circle.style.strokeDashoffset = '283'; // Inizio (vuoto)
+                setTimeout(() => {
+                    circle.style.strokeDashoffset = '56'; // Target (80%)
+                }, 100);
+            }
+        });
+    </script>
+</body></html>
