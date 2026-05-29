@@ -1,6 +1,8 @@
 import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useIdea } from '../context/ideacontext';
+import { analyzeIdea } from '../services/geminiService';
+import Loader from '../components/Loader';
 import '../styles/DashboardPage.css';
 import mockData from '../../example.js';
 
@@ -16,15 +18,30 @@ import BottomNav from '../components/BottomNav';
 
 export default function DashboardPage() {
   const navigate = useNavigate();
-  const { idea } = useIdea();
+  const { idea, isLoading, setIsLoading } = useIdea();
   const [dashboardData, setDashboardData] = useState(mockData);
   const [activeTab, setActiveTab] = useState('dashboard');
 
   useEffect(() => {
     if (!idea || idea.trim() === '') {
       navigate('/');
+      return;
     }
-  }, [idea, navigate]);
+
+    const fetchAnalysis = async () => {
+      try {
+        setIsLoading(true);
+        const data = await analyzeIdea(idea);
+        setDashboardData(data);
+      } catch (error) {
+        console.error("Errore durante il recupero dell'analisi di Gemini:", error);
+      } finally {
+        setIsLoading(false);
+      }
+    };
+
+    fetchAnalysis();
+  }, [idea, navigate, setIsLoading]);
 
   const handleTabChange = (tab) => {
     setActiveTab(tab);
@@ -33,8 +50,8 @@ export default function DashboardPage() {
     }
   };
 
-  // Se non c'è l'idea, evita di renderizzare la dashboard durante il re-direct
-  if (!idea || idea.trim() === '') {
+  // Se non c'è l'idea e non stiamo caricando, evita di renderizzare la dashboard durante il re-direct
+  if ((!idea || idea.trim() === '') && !isLoading) {
     return null;
   }
 
@@ -48,8 +65,10 @@ export default function DashboardPage() {
 
   return (
     <div className="dashboard-page-wrapper">
+      {isLoading && <Loader message="GENERAZIONE ANALISI IN CORSO" />}
+
       {/* TopAppBar */}
-      <DashboardHeader title="NOME PROGETTO" />
+      <DashboardHeader title={dashboardData.title || "NOME PROGETTO"} />
 
       <main className="dashboard-main">
         {/* Indietro Action */}
