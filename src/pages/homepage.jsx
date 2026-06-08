@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useIdea } from '../context/ideacontext';
 import Loader from '../components/Loader';
+import Logout from '../components/Logout';
 import '../styles/HomePage.css';
 
 export default function HomePage() {
@@ -128,6 +129,11 @@ export default function HomePage() {
               </div>
             </div>
           </form>
+
+          {/* Sezione Logout */}
+          <div style={{ display: 'flex', justifyContent: 'center', marginTop: '32px' }}>
+            <Logout />
+          </div>
         </div>
       </main>
 

@@ -1,20 +1,34 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
+import { useAuth } from '../context/AuthContext';
 import '../styles/LoginPage.css';
 
 export default function LoginPage() {
   const navigate = useNavigate();
+  const { login } = useAuth();
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
+  const [error, setError] = useState(null);
+  const [authLoading, setAuthLoading] = useState(false);
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
+    setError(null);
+    setAuthLoading(true);
     
     // Stampa dei dati in console all'invio
-    console.log("Login data submitted:", { email, password });
+    console.log("Tentativo di login con dati:", { email });
     
-    // Per una UX coerente, facciamo un redirect in home dopo l'invio
-    navigate('/');
+    try {
+      await login(email, password);
+      console.log("Autenticazione riuscita!");
+      navigate('/');
+    } catch (err) {
+      console.error("Errore di login:", err);
+      setError(err.message || "Credenziali non valide. Riprova.");
+    } finally {
+      setAuthLoading(false);
+    }
   };
 
   return (
@@ -43,6 +57,8 @@ export default function LoginPage() {
             <p className="login-subtitle">Inserisci le tue credenziali per autenticarti</p>
           </div>
 
+          {error && <div className="login-error-message">{error}</div>}
+
           <form className="login-form" onSubmit={handleSubmit}>
             {/* Input Email */}
             <div className="login-input-group">
@@ -56,6 +72,7 @@ export default function LoginPage() {
                   placeholder="name@domain.com"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
+                  disabled={authLoading}
                   required
                 />
               </div>
@@ -73,17 +90,20 @@ export default function LoginPage() {
                   placeholder="••••••••"
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
+                  disabled={authLoading}
                   required
                 />
               </div>
             </div>
 
             {/* Bottone per l'invio */}
-            <button type="submit" className="login-submit-btn">
+            <button type="submit" className="login-submit-btn" disabled={authLoading}>
               <span className="login-btn-bg"></span>
               <span className="login-btn-text">
-                AUTENTICA
-                <span className="material-symbols-outlined login-submit-icon">fingerprint</span>
+                {authLoading ? 'CONNETTENDO...' : 'AUTENTICA'}
+                <span className={`material-symbols-outlined login-submit-icon ${authLoading ? 'spinning' : ''}`}>
+                  {authLoading ? 'sync' : 'fingerprint'}
+                </span>
               </span>
             </button>
           </form>

@@ -3,6 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import { useIdea } from '../context/ideacontext';
 import { analyzeIdea } from '../services/geminiService';
 import Loader from '../components/Loader';
+import Logout from '../components/Logout';
 import '../styles/DashboardPage.css';
 import mockData from '../../example.js';
 
@@ -71,12 +72,13 @@ export default function DashboardPage() {
       <DashboardHeader title={dashboardData.title || "NOME PROGETTO"} />
 
       <main className="dashboard-main">
-        {/* Indietro Action */}
-        <div style={{ marginBottom: '32px' }}>
+        {/* Indietro Action & Logout */}
+        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '32px' }}>
           <button className="dashboard-back-btn" onClick={() => navigate('/')}>
             <span className="material-symbols-outlined dashboard-icon-outlined" style={{ fontSize: '14px' }} data-icon="arrow_back">arrow_back</span>
             <span className="dashboard-back-text">TORNA ALLA HOME</span>
           </button>
+          <Logout />
         </div>
 
         {/* Sintesi dell'idea */}

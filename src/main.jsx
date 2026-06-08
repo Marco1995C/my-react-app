@@ -7,6 +7,7 @@ import DashboardPage from './pages/dashboardPage.jsx'
 import LoginPage from './pages/loginPage.jsx'
 import { IdeaProvider } from './context/ideacontext.jsx'
 import { AuthProvider } from './context/AuthContext.jsx'
+import ProtectedRoute from './components/ProtectedRoute.jsx'
 import './style.css'
 
 const router = createBrowserRouter([
@@ -16,11 +17,19 @@ const router = createBrowserRouter([
     children: [
       {
         path: '',
-        element: <HomePage />,
+        element: (
+          <ProtectedRoute>
+            <HomePage />
+          </ProtectedRoute>
+        ),
       },
       {
         path: 'dashboard',
-        element: <DashboardPage />,
+        element: (
+          <ProtectedRoute>
+            <DashboardPage />
+          </ProtectedRoute>
+        ),
       },
       {
         path: 'login',

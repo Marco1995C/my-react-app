@@ -290,3 +290,34 @@
   letter-spacing: 0.05em;
   text-transform: uppercase;
 }
+
+/* Error message styling */
+.login-error-message {
+  background-color: rgba(239, 68, 68, 0.1);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  color: #ff6b6b;
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-size: 13px;
+  text-align: center;
+  margin-bottom: 24px;
+  font-family: 'Inter', sans-serif;
+  letter-spacing: -0.01em;
+  box-shadow: 0 0 10px rgba(239, 68, 68, 0.05);
+}
+
+/* Disabled styling */
+.login-submit-btn:disabled, .login-input:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Spinning keyframes */
+.login-submit-icon.spinning {
+  animation: login-spin 1s linear infinite;
+}
+
+@keyframes login-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
