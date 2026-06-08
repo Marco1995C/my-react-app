@@ -6,6 +6,7 @@ import HomePage from './pages/homepage.jsx'
 import DashboardPage from './pages/dashboardPage.jsx'
 import LoginPage from './pages/loginPage.jsx'
 import { IdeaProvider } from './context/ideacontext.jsx'
+import { AuthProvider } from './context/AuthContext.jsx'
 import './style.css'
 
 const router = createBrowserRouter([
@@ -31,8 +32,10 @@ const router = createBrowserRouter([
 
 ReactDOM.createRoot(document.getElementById('app')).render(
   <React.StrictMode>
-    <IdeaProvider>
-      <RouterProvider router={router} />
-    </IdeaProvider>
+    <AuthProvider>
+      <IdeaProvider>
+        <RouterProvider router={router} />
+      </IdeaProvider>
+    </AuthProvider>
   </React.StrictMode>
 )
